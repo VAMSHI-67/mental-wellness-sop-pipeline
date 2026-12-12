@@ -1,0 +1,50 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 5977
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C06",
+      "facts": {
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Constrain exercise records and identify privacy approvals needed before real use.",
+      "steps": [
+        {
+          "action": "The exercise records custodian restricts the fictional log to incident ID, role-based observations, ownership, decisions and handoff acknowledgements. Use synthetic data only in inputs, prompts, outputs and demonstrations. Exclude credentials, identifiable student or patient information and unrelated records. Access is limited to designated exercise reviewers; real institutional collection or sharing requires separate authorized policy and legal review.",
+          "content": "minimum data and access",
+          "evidence": [
+            "C06-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C06-S1",
+          "owner": "Exercise coordinator",
+          "record": "minimum data and access review record"
+        },
+        {
+          "action": "The coordinator records proposed storage, permitted reviewer roles, retention owner and deletion-review decision in the exercise register. The privacy reviewer must approve real retention periods, disclosure authority, access controls and incident-reporting duties before adoption; none are inferred from this fictional template. Preserve the source and audit provenance of a review bundle while preventing publication of secrets or real personal records.",
+          "content": "retention and disclosure review",
+          "evidence": [
+            "C06-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C06-S2",
+          "owner": "Exercise coordinator",
+          "record": "retention and disclosure review review record"
+        }
+      ]
+    },
+    "index": 1,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "02d9fd694aa51e14be35431b1e5d2a9cda8897aad29c5cf90e40348d92df7be9"
+}

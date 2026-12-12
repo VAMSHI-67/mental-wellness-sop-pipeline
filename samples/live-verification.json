@@ -1,0 +1,56 @@
+{
+  "chapters": {
+    "C01": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C02": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C03": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C04": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C05": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C06": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    },
+    "C07": {
+      "attempts": 1,
+      "audit_issues": [],
+      "error": null,
+      "state": "audited"
+    }
+  },
+  "generation_verified": true,
+  "model": "gemini-3.5-flash-lite",
+  "no_mock_fallback": true,
+  "operational_approval": false,
+  "outcome": "ready_for_human_review",
+  "provider": "gemini",
+  "review_score": 100.0,
+  "review_verified": true,
+  "run_fingerprint": "1a5f0fe863cc3e0761fdcc1bde757225ffc18c565a01807793435f94a55bbb38",
+  "semantic_review": "pending"
+}

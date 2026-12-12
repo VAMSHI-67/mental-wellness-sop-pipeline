@@ -1,0 +1,8 @@
+{
+  "checks": {
+    "member_hash_manifest": true,
+    "repeat_build_identical": true,
+    "no_environment_or_cache_files": true
+  },
+  "scope": "Local package only; no publication or form submission; actual transcript exports and share links pending"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "college-exercise-001",
+  "synthetic": true,
+  "setting": "engineering_college",
+  "jurisdiction": "EXERCISE",
+  "as_of": "2026-12-12",
+  "facts": {
+    "data_class": "synthetic_only",
+    "author_role": "Exercise coordinator",
+    "review_role": "Human response lead and policy reviewer",
+    "exercise_event": "A fictional staff observer reports a scripted wellness concern during a campus tabletop exercise.",
+    "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision."
+  },
+  "required_sources": [
+    "EXERCISE-PROTOCOL"
+  ],
+  "unresolved_questions": []
+}

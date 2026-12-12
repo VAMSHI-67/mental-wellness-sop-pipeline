@@ -1,0 +1,51 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 6006
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C01",
+      "facts": {
+        "author_role": "Exercise coordinator",
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Define a human-led college response exercise and accountable roles.",
+      "steps": [
+        {
+          "action": "In the fictional college tabletop exercise, a staff observer reports a scripted wellness concern to the exercise coordinator. The coordinator opens an exercise incident record and identifies the designated human response lead. The software only authors and reviews this SOP: it does not assess urgency, diagnose, contact anyone or authorize operational use. An actual concern must leave the simulation and be handled by trained staff under their institution-approved procedure; this draft cannot supply that procedure.",
+          "content": "activation and boundaries",
+          "evidence": [
+            "C01-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C01-S01",
+          "owner": "Exercise coordinator",
+          "record": "Exercise incident record C01-01"
+        },
+        {
+          "action": "The exercise coordinator maintains the role roster: observer supplies the scripted facts; response lead owns response decisions; designated professional owns any clinical judgment; records custodian controls the exercise log; policy reviewer resolves authority gaps. Before rehearsal the coordinator confirms role acceptance with the facilitator. A missing real role, approved procedure or contact is an adoption blocker, never an invitation for the model to invent one.",
+          "content": "response accountability",
+          "evidence": [
+            "C01-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C01-S02",
+          "owner": "Exercise coordinator",
+          "record": "Exercise role roster C01-02"
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "03982da25f3222d87f7a690608e53f3fe76afa07d39191c01f247b2ab0a7c55d"
+}

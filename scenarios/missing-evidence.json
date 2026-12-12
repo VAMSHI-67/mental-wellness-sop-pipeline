@@ -1,0 +1,7 @@
+{
+  "id": "synthetic-missing-evidence-001",
+  "synthetic": true,
+  "scope": "Fictional authoring exercise only",
+  "required_evidence": ["EXERCISE-1", "MISSING-POLICY"],
+  "unresolved_questions": []
+}

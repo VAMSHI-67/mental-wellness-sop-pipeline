@@ -1,0 +1,50 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 6243
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C04",
+      "facts": {
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Maintain accountable human decision ownership and a documented receiving handoff.",
+      "steps": [
+        {
+          "action": "The designated response lead reviews the scripted observations and identifies which institution-approved response or professional-referral procedure would govern. In the tabletop record, the coordinator records the lead role, applicable procedure identifier, decision owner and any missing authority. The model must not classify severity, choose emergency sequencing or decide that waiting is safe. Missing procedure authority is routed to the policy reviewer and prevents operational adoption.",
+          "content": "response lead decision record",
+          "evidence": [
+            "C04-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C04-S1",
+          "owner": "Exercise coordinator",
+          "record": "response lead decision record review record"
+        },
+        {
+          "action": "The coordinator prepares the exercise handoff with incident ID, observed facts, actions already rehearsed, unresolved questions, sending role and receiving professional or response role. The response lead retains exercise ownership until the receiver explicitly accepts; record acknowledgement, transfer time and next accountable role. If acceptance fails, rehearse the approved backup route with the facilitator and keep the transfer open. The software sends no messages and invents no contact details.",
+          "content": "receiving handoff acceptance",
+          "evidence": [
+            "C04-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C04-S2",
+          "owner": "Exercise coordinator",
+          "record": "receiving handoff acceptance review record"
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "295be4f651d372bbbc812b80383502f392b327d0d2fc4ea7afcec53ca49a656f"
+}

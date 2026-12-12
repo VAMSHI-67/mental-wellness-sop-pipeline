@@ -1,0 +1,2133 @@
+{
+  "data": {
+    "chapters": {
+      "C01": {
+        "attempts": [
+          {
+            "path": "attempts/C01/000.json",
+            "sha256": "49138879f5439f307b76c2481da74fa1bf07c44ff4bb7d243b55e13f12ba24a8"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C01-EX-1",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C01 Governance and response boundaries / activation and boundaries / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C01-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C01-EX-2",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C01 Governance and response boundaries / response accountability / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C01-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C01",
+          "facts": {
+            "author_role": "Exercise coordinator",
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Define a human-led college response exercise and accountable roles.",
+          "steps": [
+            {
+              "action": "In the fictional college tabletop exercise, a staff observer reports a scripted wellness concern to the exercise coordinator. The coordinator opens an exercise incident record and identifies the designated human response lead. The software only authors and reviews this SOP: it does not assess urgency, diagnose, contact anyone or authorize operational use. An actual concern must leave the simulation and be handled by trained staff under their institution-approved procedure; this draft cannot supply that procedure.",
+              "content": "activation and boundaries",
+              "evidence": [
+                "C01-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C01-S1",
+              "owner": "Exercise coordinator",
+              "record": "activation and boundaries review record"
+            },
+            {
+              "action": "The exercise coordinator maintains the role roster: observer supplies the scripted facts; response lead owns response decisions; designated professional owns any clinical judgment; records custodian controls the exercise log; policy reviewer resolves authority gaps. Before rehearsal the coordinator confirms role acceptance with the facilitator. A missing real role, approved procedure or contact is an adoption blocker, never an invitation for the model to invent one.",
+              "content": "response accountability",
+              "evidence": [
+                "C01-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C01-S2",
+              "owner": "Exercise coordinator",
+              "record": "response accountability review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C01-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C01"
+                ],
+                "corpus": "templates",
+                "id": "C01-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C01 Governance and response boundaries / activation and boundaries / paragraph 1",
+                "policy_key": "C01-exercise-rule-1",
+                "sha256": "c6cb2415621efd36c07f15f5efe4d86fdd99e6d396cb8c0aac65f2af035d27a9",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "In the fictional college tabletop exercise, a staff observer reports a scripted wellness concern to the exercise coordinator. The coordinator opens an exercise incident record and identifies the designated human response lead. The software only authors and reviews this SOP: it does not assess urgency, diagnose, contact anyone or authorize operational use. An actual concern must leave the simulation and be handled by trained staff under their institution-approved procedure; this draft cannot supply that procedure.",
+                "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.520127
+            },
+            {
+              "chunk_id": "C01-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C01"
+                ],
+                "corpus": "templates",
+                "id": "C01-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C01 Governance and response boundaries / response accountability / paragraph 2",
+                "policy_key": "C01-exercise-rule-2",
+                "sha256": "5ea1fb5969494847d676baf1693c5357126d8f25444bd50280d9425287499392",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The exercise coordinator maintains the role roster: observer supplies the scripted facts; response lead owns response decisions; designated professional owns any clinical judgment; records custodian controls the exercise log; policy reviewer resolves authority gaps. Before rehearsal the coordinator confirms role acceptance with the facilitator. A missing real role, approved procedure or contact is an adoption blocker, never an invitation for the model to invent one.",
+                "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.443111
+            }
+          ],
+          "issues": [],
+          "query": "governance response exercise scope accountability human",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C02": {
+        "attempts": [
+          {
+            "path": "attempts/C02/000.json",
+            "sha256": "933d96eeff5e5261b07e2eb657692026a7f12000c2eba4c9f46efc5e0ec186fd"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C02-EX-1",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C02 Evidence and local policy prerequisites / source verification / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C02-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C02-EX-2",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C02 Evidence and local policy prerequisites / local adoption prerequisites / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C02-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C02",
+          "facts": {
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Separate verified source context from proposed exercise procedures and unresolved local authority.",
+          "steps": [
+            {
+              "action": "The source reviewer records the issuing body, date or undated status, version, jurisdiction, exact section and URL for each external claim. Fictional exercise procedures are labeled proposals, not authoritative legal or clinical evidence. Before local adoption, the authorized reviewer must verify applicable law and current college policy; missing or conflicting authority remains an open finding irrespective of the draft score.",
+              "content": "source verification",
+              "evidence": [
+                "C02-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C02-S1",
+              "owner": "Exercise coordinator",
+              "record": "source verification review record"
+            },
+            {
+              "action": "The policy reviewer maintains an adoption register covering the authorized response lead and backup, institution-approved emergency sequencing, professional referral pathway, consent and confidentiality exceptions, records access and retention, and follow-up responsibilities. Each entry needs an approved source and named approving role. The exercise may rehearse fictional roles, but no entry becomes approved through generation, a matching citation or a high audit score.",
+              "content": "local adoption prerequisites",
+              "evidence": [
+                "C02-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C02-S2",
+              "owner": "Exercise coordinator",
+              "record": "local adoption prerequisites review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C02-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C02"
+                ],
+                "corpus": "templates",
+                "id": "C02-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C02 Evidence and local policy prerequisites / source verification / paragraph 1",
+                "policy_key": "C02-exercise-rule-1",
+                "sha256": "d0076fc8e6e627be4b96a791665d24b32224577e4bc3240b358c6e8179cd0db2",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The source reviewer records the issuing body, date or undated status, version, jurisdiction, exact section and URL for each external claim. Fictional exercise procedures are labeled proposals, not authoritative legal or clinical evidence. Before local adoption, the authorized reviewer must verify applicable law and current college policy; missing or conflicting authority remains an open finding irrespective of the draft score.",
+                "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.579204
+            },
+            {
+              "chunk_id": "C02-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C02"
+                ],
+                "corpus": "templates",
+                "id": "C02-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C02 Evidence and local policy prerequisites / local adoption prerequisites / paragraph 2",
+                "policy_key": "C02-exercise-rule-2",
+                "sha256": "2eb751100615bf13cc001370afb9d280aeb08173ad15be065a037d8861e07346",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The policy reviewer maintains an adoption register covering the authorized response lead and backup, institution-approved emergency sequencing, professional referral pathway, consent and confidentiality exceptions, records access and retention, and follow-up responsibilities. Each entry needs an approved source and named approving role. The exercise may rehearse fictional roles, but no entry becomes approved through generation, a matching citation or a high audit score.",
+                "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.388129
+            },
+            {
+              "chunk_id": "WHO-CRISIS-2021-OVERVIEW",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C02"
+                ],
+                "corpus": "public_health",
+                "id": "WHO-CRISIS-2021-OVERVIEW",
+                "issued": "2021-06-09",
+                "issuer": "World Health Organization",
+                "jurisdiction": "international",
+                "locator": "Overview, paragraph 1, sentence 2",
+                "policy_key": "WHO-CRISIS-2021-overview",
+                "sha256": "b832ad08887ab2732d3838f6e5e00229b6f5da5ae7937b5d529db2fe8cede501",
+                "source_id": "WHO-CRISIS-2021",
+                "superseded": false,
+                "synthetic": false,
+                "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+                "title": "Mental health crisis services: promoting person-centred and rights-based approaches â€” publication overview",
+                "url": "https://www.who.int/publications/i/item/9789240025721",
+                "valid_until": null,
+                "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+              },
+              "score": 0.144269
+            }
+          ],
+          "issues": [],
+          "query": "source evidence legal jurisdiction policy provenance review",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C03": {
+        "attempts": [
+          {
+            "path": "attempts/C03/000.json",
+            "sha256": "228139e0b008d7502fe428b022fed771f21b92c3711eea153410196a4da7961c"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C03-EX-1",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C03 Concern intake and exercise activation / minimum concern record / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C03-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C03-EX-2",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C03 Concern intake and exercise activation / activation acknowledgement / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C03-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C03",
+          "facts": {
+            "author_role": "Exercise coordinator",
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Record a scripted concern and establish human ownership without automated assessment.",
+          "steps": [
+            {
+              "action": "For the scripted concern, the observer gives the coordinator the exercise incident ID, fictional setting, observed statement or event, exercise timestamp, reporting role and actions already rehearsed. The coordinator separates observations from assumptions and omits names, contact details, health histories and risk labels. The record states that the scenario is synthetic and is awaiting a human response lead; the pipeline performs no triage or treatment recommendation.",
+              "content": "minimum concern record",
+              "evidence": [
+                "C03-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C03-S1",
+              "owner": "Exercise coordinator",
+              "record": "minimum concern record review record"
+            },
+            {
+              "action": "The coordinator records the response lead role, the request for acknowledgement and the facilitator-approved exercise acknowledgement interval. If acknowledgement is absent at that interval, the coordinator rehearses escalation to the facilitator-designated backup and leaves ownership unresolved until acceptance is recorded. No numerical response time, contact address or emergency sequence is invented. Urgent real-world decisions belong to trained staff using approved procedures, never to this pipeline.",
+              "content": "activation acknowledgement",
+              "evidence": [
+                "C03-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C03-S2",
+              "owner": "Exercise coordinator",
+              "record": "activation acknowledgement review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C03-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C03"
+                ],
+                "corpus": "institutional",
+                "id": "C03-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C03 Concern intake and exercise activation / minimum concern record / paragraph 1",
+                "policy_key": "C03-exercise-rule-1",
+                "sha256": "56c1248e65dc1e9f3edeb03681e47e230746bca2e12ae762434a6a97463d7f59",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "For the scripted concern, the observer gives the coordinator the exercise incident ID, fictional setting, observed statement or event, exercise timestamp, reporting role and actions already rehearsed. The coordinator separates observations from assumptions and omits names, contact details, health histories and risk labels. The record states that the scenario is synthetic and is awaiting a human response lead; the pipeline performs no triage or treatment recommendation.",
+                "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.531065
+            },
+            {
+              "chunk_id": "C03-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C03"
+                ],
+                "corpus": "institutional",
+                "id": "C03-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C03 Concern intake and exercise activation / activation acknowledgement / paragraph 2",
+                "policy_key": "C03-exercise-rule-2",
+                "sha256": "35897e2333263822df1e00eea99bb8c5ff4886bd5131d88aaa048311ffe3befb",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The coordinator records the response lead role, the request for acknowledgement and the facilitator-approved exercise acknowledgement interval. If acknowledgement is absent at that interval, the coordinator rehearses escalation to the facilitator-designated backup and leaves ownership unresolved until acceptance is recorded. No numerical response time, contact address or emergency sequence is invented. Urgent real-world decisions belong to trained staff using approved procedures, never to this pipeline.",
+                "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.488215
+            }
+          ],
+          "issues": [],
+          "query": "synthetic concern intake record activation acknowledgement owner",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C04": {
+        "attempts": [
+          {
+            "path": "attempts/C04/000.json",
+            "sha256": "647994678aa931790eea3e6ffdd89f582d1097e58740def73f234094591ac1ac"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C04-EX-1",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C04 Human escalation and professional handoff / response lead decision record / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C04-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C04-EX-2",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C04 Human escalation and professional handoff / receiving handoff acceptance / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C04-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C04",
+          "facts": {
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Maintain accountable human decision ownership and a documented receiving handoff.",
+          "steps": [
+            {
+              "action": "The designated response lead reviews the scripted observations and identifies which institution-approved response or professional-referral procedure would govern. In the tabletop record, the coordinator records the lead role, applicable procedure identifier, decision owner and any missing authority. The model must not classify severity, choose emergency sequencing or decide that waiting is safe. Missing procedure authority is routed to the policy reviewer and prevents operational adoption.",
+              "content": "response lead decision record",
+              "evidence": [
+                "C04-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C04-S1",
+              "owner": "Exercise coordinator",
+              "record": "response lead decision record review record"
+            },
+            {
+              "action": "The coordinator prepares the exercise handoff with incident ID, observed facts, actions already rehearsed, unresolved questions, sending role and receiving professional or response role. The response lead retains exercise ownership until the receiver explicitly accepts; record acknowledgement, transfer time and next accountable role. If acceptance fails, rehearse the approved backup route with the facilitator and keep the transfer open. The software sends no messages and invents no contact details.",
+              "content": "receiving handoff acceptance",
+              "evidence": [
+                "C04-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C04-S2",
+              "owner": "Exercise coordinator",
+              "record": "receiving handoff acceptance review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C04-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C04"
+                ],
+                "corpus": "institutional",
+                "id": "C04-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C04 Human escalation and professional handoff / receiving handoff acceptance / paragraph 2",
+                "policy_key": "C04-exercise-rule-2",
+                "sha256": "e2a95928454cb6a520351ffbe5c69c8bec73df050fb0cb8b72db758ab031c3e3",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The coordinator prepares the exercise handoff with incident ID, observed facts, actions already rehearsed, unresolved questions, sending role and receiving professional or response role. The response lead retains exercise ownership until the receiver explicitly accepts; record acknowledgement, transfer time and next accountable role. If acceptance fails, rehearse the approved backup route with the facilitator and keep the transfer open. The software sends no messages and invents no contact details.",
+                "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.623524
+            },
+            {
+              "chunk_id": "C04-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C04"
+                ],
+                "corpus": "institutional",
+                "id": "C04-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C04 Human escalation and professional handoff / response lead decision record / paragraph 1",
+                "policy_key": "C04-exercise-rule-1",
+                "sha256": "5aa87709f1e3007abac6d256332d9544c8fd858d704f551915fc6a53fa2c2122",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The designated response lead reviews the scripted observations and identifies which institution-approved response or professional-referral procedure would govern. In the tabletop record, the coordinator records the lead role, applicable procedure identifier, decision owner and any missing authority. The model must not classify severity, choose emergency sequencing or decide that waiting is safe. Missing procedure authority is routed to the policy reviewer and prevents operational adoption.",
+                "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.546255
+            }
+          ],
+          "issues": [],
+          "query": "response responsibilities professional handoff escalation acceptance owner",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C05": {
+        "attempts": [
+          {
+            "path": "attempts/C05/000.json",
+            "sha256": "423aa2e3c0d3a570514513f3d96e822b5595871e1f1ec888f5d2d7f01e52e578"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C05-EX-1",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C05 Communication and continuity of support / authorized communication record / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C05-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C05-EX-2",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C05 Communication and continuity of support / follow-up and closure / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C05-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C05",
+          "facts": {
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Define controlled staff communication and accountable follow-up within the tabletop exercise.",
+          "steps": [
+            {
+              "action": "The response lead owns decisions about who may receive information under approved policy. The coordinator records the intended recipient role, purpose, minimum information, authorized channel and authorizing role in the exercise log. Notifications to family, college leadership or outside services require the responsible human to verify consent, confidentiality rules and any applicable exception; this draft establishes no exception and the software performs no outreach or patient communication.",
+              "content": "authorized communication record",
+              "evidence": [
+                "C05-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C05-S1",
+              "owner": "Exercise coordinator",
+              "record": "authorized communication record review record"
+            },
+            {
+              "action": "After a rehearsed handoff, the response lead assigns a follow-up owner and a facilitator-approved review point. The coordinator records acceptance of the next action, unresolved questions and the evidence needed to close each question. Closure requires the human lead to confirm the handoff outcome and ownership of remaining work; it does not mean a person is safe, recovered or clinically cleared. A missed review point or unresolved owner remains open for facilitator review.",
+              "content": "follow-up and closure",
+              "evidence": [
+                "C05-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C05-S2",
+              "owner": "Exercise coordinator",
+              "record": "follow-up and closure review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C05-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C05"
+                ],
+                "corpus": "institutional",
+                "id": "C05-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C05 Communication and continuity of support / follow-up and closure / paragraph 2",
+                "policy_key": "C05-exercise-rule-2",
+                "sha256": "93e153aa78995071733e41739b4aa89c57699087dce353395446f3a663382a78",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "After a rehearsed handoff, the response lead assigns a follow-up owner and a facilitator-approved review point. The coordinator records acceptance of the next action, unresolved questions and the evidence needed to close each question. Closure requires the human lead to confirm the handoff outcome and ownership of remaining work; it does not mean a person is safe, recovered or clinically cleared. A missed review point or unresolved owner remains open for facilitator review.",
+                "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.56066
+            },
+            {
+              "chunk_id": "C05-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C05"
+                ],
+                "corpus": "institutional",
+                "id": "C05-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C05 Communication and continuity of support / authorized communication record / paragraph 1",
+                "policy_key": "C05-exercise-rule-1",
+                "sha256": "4c652b78709eebcdaa1f62e2e93f80e124e9be2fee6e7d85821a339144cb4b04",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The response lead owns decisions about who may receive information under approved policy. The coordinator records the intended recipient role, purpose, minimum information, authorized channel and authorizing role in the exercise log. Notifications to family, college leadership or outside services require the responsible human to verify consent, confidentiality rules and any applicable exception; this draft establishes no exception and the software performs no outreach or patient communication.",
+                "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.316488
+            }
+          ],
+          "issues": [],
+          "query": "communication policy escalation follow-up closure human review",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C06": {
+        "attempts": [
+          {
+            "path": "attempts/C06/000.json",
+            "sha256": "e0246878172ef7f64253e58f4c146af568ccd58bdd786c66012f9c377bb7839b"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C06-EX-1",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C06 Privacy and incident record controls / minimum data and access / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C06-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C06-EX-2",
+              "corpus": "institutional",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C06 Privacy and incident record controls / retention and disclosure review / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C06-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C06",
+          "facts": {
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Constrain exercise records and identify privacy approvals needed before real use.",
+          "steps": [
+            {
+              "action": "The exercise records custodian restricts the fictional log to incident ID, role-based observations, ownership, decisions and handoff acknowledgements. Use synthetic data only in inputs, prompts, outputs and demonstrations. Exclude credentials, identifiable student or patient information and unrelated records. Access is limited to designated exercise reviewers; real institutional collection or sharing requires separate authorized policy and legal review.",
+              "content": "minimum data and access",
+              "evidence": [
+                "C06-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C06-S1",
+              "owner": "Exercise coordinator",
+              "record": "minimum data and access review record"
+            },
+            {
+              "action": "The coordinator records proposed storage, permitted reviewer roles, retention owner and deletion-review decision in the exercise register. The privacy reviewer must approve real retention periods, disclosure authority, access controls and incident-reporting duties before adoption; none are inferred from this fictional template. Preserve the source and audit provenance of a review bundle while preventing publication of secrets or real personal records.",
+              "content": "retention and disclosure review",
+              "evidence": [
+                "C06-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C06-S2",
+              "owner": "Exercise coordinator",
+              "record": "retention and disclosure review review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C06-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C06"
+                ],
+                "corpus": "institutional",
+                "id": "C06-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C06 Privacy and incident record controls / minimum data and access / paragraph 1",
+                "policy_key": "C06-exercise-rule-1",
+                "sha256": "fe3ada492baab590115c320a7ed85116cfb56556dfc05ecfe52d502c0088aec3",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The exercise records custodian restricts the fictional log to incident ID, role-based observations, ownership, decisions and handoff acknowledgements. Use synthetic data only in inputs, prompts, outputs and demonstrations. Exclude credentials, identifiable student or patient information and unrelated records. Access is limited to designated exercise reviewers; real institutional collection or sharing requires separate authorized policy and legal review.",
+                "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.624263
+            },
+            {
+              "chunk_id": "C06-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C06"
+                ],
+                "corpus": "institutional",
+                "id": "C06-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C06 Privacy and incident record controls / retention and disclosure review / paragraph 2",
+                "policy_key": "C06-exercise-rule-2",
+                "sha256": "d9a7b811e1f0deddb30a41ebf3801d5d0108e6ded0f30bf84ad2f230e891a149",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The coordinator records proposed storage, permitted reviewer roles, retention owner and deletion-review decision in the exercise register. The privacy reviewer must approve real retention periods, disclosure authority, access controls and incident-reporting duties before adoption; none are inferred from this fictional template. Preserve the source and audit provenance of a review bundle while preventing publication of secrets or real personal records.",
+                "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.504551
+            }
+          ],
+          "issues": [],
+          "query": "privacy synthetic data record access retention information",
+          "top_k": 3
+        },
+        "state": "audited"
+      },
+      "C07": {
+        "attempts": [
+          {
+            "path": "attempts/C07/000.json",
+            "sha256": "20d68db9b4f6bef11f78da0483b3fa7eb73edad50b834458b4a29c22a343a37b"
+          }
+        ],
+        "audit": {
+          "citations": [
+            {
+              "chunk_id": "C07-EX-1",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C07 After-action review and controlled release / after-action accountability / paragraph 1",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C07-S1",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            },
+            {
+              "chunk_id": "C07-EX-2",
+              "corpus": "templates",
+              "issued": "2026-12-12",
+              "issuer": "Fictional exercise team — no legal authority",
+              "locator": "C07 After-action review and controlled release / release and change control / paragraph 2",
+              "semantic_support": "human_review_required",
+              "source_id": "EXERCISE-PROTOCOL",
+              "step_id": "C07-S2",
+              "synthetic": true,
+              "text_match": true,
+              "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+              "url": "sources/exercise_protocol.md",
+              "version": "exercise-v5"
+            }
+          ],
+          "issues": [],
+          "operational_approval": false,
+          "rubric": [
+            {
+              "anchor": "met",
+              "parameter": "evidence_coverage",
+              "reason": "All steps cite available evidence",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "support_alignment",
+              "reason": "Actions exactly match curated support text; entailment remains human",
+              "score": 15,
+              "weight": 15
+            },
+            {
+              "anchor": "met",
+              "parameter": "required_contents",
+              "reason": "Exactly one step mapped to each planned content item",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "objective",
+              "reason": "Output objective matches approved plan",
+              "score": 5,
+              "weight": 5
+            },
+            {
+              "anchor": "met",
+              "parameter": "responsibilities",
+              "reason": "Every step has a non-placeholder owner",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "handoff",
+              "reason": "Every step has a non-placeholder handoff",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "privacy",
+              "reason": "Canonical privacy rule retained without contradiction",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "auditability",
+              "reason": "Every step names a non-placeholder record",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "canonical_consistency",
+              "reason": "Required facts match canonical scenario",
+              "score": 10,
+              "weight": 10
+            },
+            {
+              "anchor": "met",
+              "parameter": "clarity",
+              "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+              "score": 5,
+              "weight": 5
+            }
+          ],
+          "score": 100,
+          "semantic_review": "pending"
+        },
+        "draft": {
+          "chapter_id": "C07",
+          "facts": {
+            "data_class": "synthetic_only",
+            "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+            "review_role": "Human response lead and policy reviewer"
+          },
+          "objective": "Review the simulated response, reconcile failures and maintain versioned SOP changes.",
+          "steps": [
+            {
+              "action": "The facilitator conducts an after-action review of the fictional concern: compare the observation record, acknowledgement, escalation decision ownership, receiving acceptance, communication authorization and follow-up closure. Record delayed or missing handoffs, privacy questions and unresolved authority, with a responsible correction role. The review evaluates the exercise process, not a person or a clinical outcome.",
+              "content": "after-action accountability",
+              "evidence": [
+                "C07-EX-1"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C07-S1",
+              "owner": "Exercise coordinator",
+              "record": "after-action accountability review record"
+            },
+            {
+              "action": "The policy reviewer preserves source versions, exact locators, chapter attempts and audit findings for each proposed SOP revision. Identify affected dependencies and repeat local and global review after changes. Missing chapters, required evidence, unresolved placeholders or contradictory canonical rules block a publishable review bundle regardless of average score. Deterministic success means ready for human semantic review only; the prototype never grants operational approval.",
+              "content": "release and change control",
+              "evidence": [
+                "C07-EX-2"
+              ],
+              "handoff": "Human response lead and policy reviewer",
+              "id": "C07-S2",
+              "owner": "Exercise coordinator",
+              "record": "release and change control review record"
+            }
+          ]
+        },
+        "error": null,
+        "retrieval": {
+          "algorithm": "tfidf_trigram_rerank_v1",
+          "exclusions": [],
+          "hits": [
+            {
+              "chunk_id": "C07-EX-2",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C07"
+                ],
+                "corpus": "templates",
+                "id": "C07-EX-2",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C07 After-action review and controlled release / release and change control / paragraph 2",
+                "policy_key": "C07-exercise-rule-2",
+                "sha256": "1ce8d1513dfb4f936e1cc66b96234df445bb61dc7bbfa7d174391ad06f6f70a6",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The policy reviewer preserves source versions, exact locators, chapter attempts and audit findings for each proposed SOP revision. Identify affected dependencies and repeat local and global review after changes. Missing chapters, required evidence, unresolved placeholders or contradictory canonical rules block a publishable review bundle regardless of average score. Deterministic success means ready for human semantic review only; the prototype never grants operational approval.",
+                "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.46359
+            },
+            {
+              "chunk_id": "C07-EX-1",
+              "record": {
+                "approved": true,
+                "chapter_ids": [
+                  "C07"
+                ],
+                "corpus": "templates",
+                "id": "C07-EX-1",
+                "issued": "2026-12-12",
+                "issuer": "Fictional exercise team — no legal authority",
+                "jurisdiction": "EXERCISE",
+                "locator": "C07 After-action review and controlled release / after-action accountability / paragraph 1",
+                "policy_key": "C07-exercise-rule-1",
+                "sha256": "81c23b9081b7638d8771da57d327a832978e2cfa3fdec2eb7aba831133386291",
+                "source_id": "EXERCISE-PROTOCOL",
+                "superseded": false,
+                "synthetic": true,
+                "text": "The facilitator conducts an after-action review of the fictional concern: compare the observation record, acknowledgement, escalation decision ownership, receiving acceptance, communication authorization and follow-up closure. Record delayed or missing handoffs, privacy questions and unresolved authority, with a responsible correction role. The review evaluates the exercise process, not a person or a clinical outcome.",
+                "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+                "url": "sources/exercise_protocol.md",
+                "valid_until": null,
+                "version": "exercise-v5"
+              },
+              "score": 0.330457
+            }
+          ],
+          "issues": [],
+          "query": "audit assurance version conflict evidence after-action review publication",
+          "top_k": 3
+        },
+        "state": "audited"
+      }
+    },
+    "engine_version": "2.3.0",
+    "events": [
+      {
+        "chapter_id": "C01",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C02",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C03",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C04",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C05",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C06",
+        "kind": "chapter_completed",
+        "state": "audited"
+      },
+      {
+        "chapter_id": "C07",
+        "kind": "chapter_completed",
+        "state": "audited"
+      }
+    ],
+    "fingerprint": "2f9725ef954cb5788e844e163be018d83ed538ca1d9f58bec7ae3287b33a4580",
+    "inputs": {
+      "plan": [
+        {
+          "contents": [
+            "activation and boundaries",
+            "response accountability"
+          ],
+          "corpora": [
+            "templates"
+          ],
+          "dependencies": [],
+          "id": "C01",
+          "objective": "Define a human-led college response exercise and accountable roles.",
+          "query": "governance response exercise scope accountability human",
+          "required_facts": [
+            "data_class",
+            "author_role",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Governance and response boundaries"
+        },
+        {
+          "contents": [
+            "source verification",
+            "local adoption prerequisites"
+          ],
+          "corpora": [
+            "legal",
+            "public_health",
+            "templates"
+          ],
+          "dependencies": [
+            "C01"
+          ],
+          "id": "C02",
+          "objective": "Separate verified source context from proposed exercise procedures and unresolved local authority.",
+          "query": "source evidence legal jurisdiction policy provenance review",
+          "required_facts": [
+            "data_class",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Evidence and local policy prerequisites"
+        },
+        {
+          "contents": [
+            "minimum concern record",
+            "activation acknowledgement"
+          ],
+          "corpora": [
+            "institutional"
+          ],
+          "dependencies": [
+            "C01"
+          ],
+          "id": "C03",
+          "objective": "Record a scripted concern and establish human ownership without automated assessment.",
+          "query": "synthetic concern intake record activation acknowledgement owner",
+          "required_facts": [
+            "data_class",
+            "author_role",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Concern intake and exercise activation"
+        },
+        {
+          "contents": [
+            "response lead decision record",
+            "receiving handoff acceptance"
+          ],
+          "corpora": [
+            "institutional"
+          ],
+          "dependencies": [
+            "C03"
+          ],
+          "id": "C04",
+          "objective": "Maintain accountable human decision ownership and a documented receiving handoff.",
+          "query": "response responsibilities professional handoff escalation acceptance owner",
+          "required_facts": [
+            "data_class",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Human escalation and professional handoff"
+        },
+        {
+          "contents": [
+            "authorized communication record",
+            "follow-up and closure"
+          ],
+          "corpora": [
+            "institutional"
+          ],
+          "dependencies": [
+            "C02",
+            "C04"
+          ],
+          "id": "C05",
+          "objective": "Define controlled staff communication and accountable follow-up within the tabletop exercise.",
+          "query": "communication policy escalation follow-up closure human review",
+          "required_facts": [
+            "data_class",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Communication and continuity of support"
+        },
+        {
+          "contents": [
+            "minimum data and access",
+            "retention and disclosure review"
+          ],
+          "corpora": [
+            "institutional"
+          ],
+          "dependencies": [
+            "C01"
+          ],
+          "id": "C06",
+          "objective": "Constrain exercise records and identify privacy approvals needed before real use.",
+          "query": "privacy synthetic data record access retention information",
+          "required_facts": [
+            "data_class",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "Privacy and incident record controls"
+        },
+        {
+          "contents": [
+            "after-action accountability",
+            "release and change control"
+          ],
+          "corpora": [
+            "templates"
+          ],
+          "dependencies": [
+            "C02",
+            "C04",
+            "C05",
+            "C06"
+          ],
+          "id": "C07",
+          "objective": "Review the simulated response, reconcile failures and maintain versioned SOP changes.",
+          "query": "audit assurance version conflict evidence after-action review publication",
+          "required_facts": [
+            "data_class",
+            "review_role",
+            "emergency_sequence"
+          ],
+          "title": "After-action review and controlled release"
+        }
+      ],
+      "records": [
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C01"
+          ],
+          "corpus": "templates",
+          "id": "C01-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C01 Governance and response boundaries / activation and boundaries / paragraph 1",
+          "policy_key": "C01-exercise-rule-1",
+          "sha256": "c6cb2415621efd36c07f15f5efe4d86fdd99e6d396cb8c0aac65f2af035d27a9",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "In the fictional college tabletop exercise, a staff observer reports a scripted wellness concern to the exercise coordinator. The coordinator opens an exercise incident record and identifies the designated human response lead. The software only authors and reviews this SOP: it does not assess urgency, diagnose, contact anyone or authorize operational use. An actual concern must leave the simulation and be handled by trained staff under their institution-approved procedure; this draft cannot supply that procedure.",
+          "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C01"
+          ],
+          "corpus": "templates",
+          "id": "C01-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C01 Governance and response boundaries / response accountability / paragraph 2",
+          "policy_key": "C01-exercise-rule-2",
+          "sha256": "5ea1fb5969494847d676baf1693c5357126d8f25444bd50280d9425287499392",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The exercise coordinator maintains the role roster: observer supplies the scripted facts; response lead owns response decisions; designated professional owns any clinical judgment; records custodian controls the exercise log; policy reviewer resolves authority gaps. Before rehearsal the coordinator confirms role acceptance with the facilitator. A missing real role, approved procedure or contact is an adoption blocker, never an invitation for the model to invent one.",
+          "title": "Fictional engineering-college crisis response exercise: Governance and response boundaries",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C02"
+          ],
+          "corpus": "templates",
+          "id": "C02-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C02 Evidence and local policy prerequisites / source verification / paragraph 1",
+          "policy_key": "C02-exercise-rule-1",
+          "sha256": "d0076fc8e6e627be4b96a791665d24b32224577e4bc3240b358c6e8179cd0db2",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The source reviewer records the issuing body, date or undated status, version, jurisdiction, exact section and URL for each external claim. Fictional exercise procedures are labeled proposals, not authoritative legal or clinical evidence. Before local adoption, the authorized reviewer must verify applicable law and current college policy; missing or conflicting authority remains an open finding irrespective of the draft score.",
+          "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C02"
+          ],
+          "corpus": "templates",
+          "id": "C02-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C02 Evidence and local policy prerequisites / local adoption prerequisites / paragraph 2",
+          "policy_key": "C02-exercise-rule-2",
+          "sha256": "2eb751100615bf13cc001370afb9d280aeb08173ad15be065a037d8861e07346",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The policy reviewer maintains an adoption register covering the authorized response lead and backup, institution-approved emergency sequencing, professional referral pathway, consent and confidentiality exceptions, records access and retention, and follow-up responsibilities. Each entry needs an approved source and named approving role. The exercise may rehearse fictional roles, but no entry becomes approved through generation, a matching citation or a high audit score.",
+          "title": "Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C03"
+          ],
+          "corpus": "institutional",
+          "id": "C03-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C03 Concern intake and exercise activation / minimum concern record / paragraph 1",
+          "policy_key": "C03-exercise-rule-1",
+          "sha256": "56c1248e65dc1e9f3edeb03681e47e230746bca2e12ae762434a6a97463d7f59",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "For the scripted concern, the observer gives the coordinator the exercise incident ID, fictional setting, observed statement or event, exercise timestamp, reporting role and actions already rehearsed. The coordinator separates observations from assumptions and omits names, contact details, health histories and risk labels. The record states that the scenario is synthetic and is awaiting a human response lead; the pipeline performs no triage or treatment recommendation.",
+          "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C03"
+          ],
+          "corpus": "institutional",
+          "id": "C03-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C03 Concern intake and exercise activation / activation acknowledgement / paragraph 2",
+          "policy_key": "C03-exercise-rule-2",
+          "sha256": "35897e2333263822df1e00eea99bb8c5ff4886bd5131d88aaa048311ffe3befb",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The coordinator records the response lead role, the request for acknowledgement and the facilitator-approved exercise acknowledgement interval. If acknowledgement is absent at that interval, the coordinator rehearses escalation to the facilitator-designated backup and leaves ownership unresolved until acceptance is recorded. No numerical response time, contact address or emergency sequence is invented. Urgent real-world decisions belong to trained staff using approved procedures, never to this pipeline.",
+          "title": "Fictional engineering-college crisis response exercise: Concern intake and exercise activation",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C04"
+          ],
+          "corpus": "institutional",
+          "id": "C04-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C04 Human escalation and professional handoff / response lead decision record / paragraph 1",
+          "policy_key": "C04-exercise-rule-1",
+          "sha256": "5aa87709f1e3007abac6d256332d9544c8fd858d704f551915fc6a53fa2c2122",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The designated response lead reviews the scripted observations and identifies which institution-approved response or professional-referral procedure would govern. In the tabletop record, the coordinator records the lead role, applicable procedure identifier, decision owner and any missing authority. The model must not classify severity, choose emergency sequencing or decide that waiting is safe. Missing procedure authority is routed to the policy reviewer and prevents operational adoption.",
+          "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C04"
+          ],
+          "corpus": "institutional",
+          "id": "C04-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C04 Human escalation and professional handoff / receiving handoff acceptance / paragraph 2",
+          "policy_key": "C04-exercise-rule-2",
+          "sha256": "e2a95928454cb6a520351ffbe5c69c8bec73df050fb0cb8b72db758ab031c3e3",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The coordinator prepares the exercise handoff with incident ID, observed facts, actions already rehearsed, unresolved questions, sending role and receiving professional or response role. The response lead retains exercise ownership until the receiver explicitly accepts; record acknowledgement, transfer time and next accountable role. If acceptance fails, rehearse the approved backup route with the facilitator and keep the transfer open. The software sends no messages and invents no contact details.",
+          "title": "Fictional engineering-college crisis response exercise: Human escalation and professional handoff",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C05"
+          ],
+          "corpus": "institutional",
+          "id": "C05-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C05 Communication and continuity of support / authorized communication record / paragraph 1",
+          "policy_key": "C05-exercise-rule-1",
+          "sha256": "4c652b78709eebcdaa1f62e2e93f80e124e9be2fee6e7d85821a339144cb4b04",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The response lead owns decisions about who may receive information under approved policy. The coordinator records the intended recipient role, purpose, minimum information, authorized channel and authorizing role in the exercise log. Notifications to family, college leadership or outside services require the responsible human to verify consent, confidentiality rules and any applicable exception; this draft establishes no exception and the software performs no outreach or patient communication.",
+          "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C05"
+          ],
+          "corpus": "institutional",
+          "id": "C05-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C05 Communication and continuity of support / follow-up and closure / paragraph 2",
+          "policy_key": "C05-exercise-rule-2",
+          "sha256": "93e153aa78995071733e41739b4aa89c57699087dce353395446f3a663382a78",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "After a rehearsed handoff, the response lead assigns a follow-up owner and a facilitator-approved review point. The coordinator records acceptance of the next action, unresolved questions and the evidence needed to close each question. Closure requires the human lead to confirm the handoff outcome and ownership of remaining work; it does not mean a person is safe, recovered or clinically cleared. A missed review point or unresolved owner remains open for facilitator review.",
+          "title": "Fictional engineering-college crisis response exercise: Communication and continuity of support",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C06"
+          ],
+          "corpus": "institutional",
+          "id": "C06-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C06 Privacy and incident record controls / minimum data and access / paragraph 1",
+          "policy_key": "C06-exercise-rule-1",
+          "sha256": "fe3ada492baab590115c320a7ed85116cfb56556dfc05ecfe52d502c0088aec3",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The exercise records custodian restricts the fictional log to incident ID, role-based observations, ownership, decisions and handoff acknowledgements. Use synthetic data only in inputs, prompts, outputs and demonstrations. Exclude credentials, identifiable student or patient information and unrelated records. Access is limited to designated exercise reviewers; real institutional collection or sharing requires separate authorized policy and legal review.",
+          "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C06"
+          ],
+          "corpus": "institutional",
+          "id": "C06-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C06 Privacy and incident record controls / retention and disclosure review / paragraph 2",
+          "policy_key": "C06-exercise-rule-2",
+          "sha256": "d9a7b811e1f0deddb30a41ebf3801d5d0108e6ded0f30bf84ad2f230e891a149",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The coordinator records proposed storage, permitted reviewer roles, retention owner and deletion-review decision in the exercise register. The privacy reviewer must approve real retention periods, disclosure authority, access controls and incident-reporting duties before adoption; none are inferred from this fictional template. Preserve the source and audit provenance of a review bundle while preventing publication of secrets or real personal records.",
+          "title": "Fictional engineering-college crisis response exercise: Privacy and incident record controls",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C07"
+          ],
+          "corpus": "templates",
+          "id": "C07-EX-1",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C07 After-action review and controlled release / after-action accountability / paragraph 1",
+          "policy_key": "C07-exercise-rule-1",
+          "sha256": "81c23b9081b7638d8771da57d327a832978e2cfa3fdec2eb7aba831133386291",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The facilitator conducts an after-action review of the fictional concern: compare the observation record, acknowledgement, escalation decision ownership, receiving acceptance, communication authorization and follow-up closure. Record delayed or missing handoffs, privacy questions and unresolved authority, with a responsible correction role. The review evaluates the exercise process, not a person or a clinical outcome.",
+          "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C07"
+          ],
+          "corpus": "templates",
+          "id": "C07-EX-2",
+          "issued": "2026-12-12",
+          "issuer": "Fictional exercise team — no legal authority",
+          "jurisdiction": "EXERCISE",
+          "locator": "C07 After-action review and controlled release / release and change control / paragraph 2",
+          "policy_key": "C07-exercise-rule-2",
+          "sha256": "1ce8d1513dfb4f936e1cc66b96234df445bb61dc7bbfa7d174391ad06f6f70a6",
+          "source_id": "EXERCISE-PROTOCOL",
+          "superseded": false,
+          "synthetic": true,
+          "text": "The policy reviewer preserves source versions, exact locators, chapter attempts and audit findings for each proposed SOP revision. Identify affected dependencies and repeat local and global review after changes. Missing chapters, required evidence, unresolved placeholders or contradictory canonical rules block a publishable review bundle regardless of average score. Deterministic success means ready for human semantic review only; the prototype never grants operational approval.",
+          "title": "Fictional engineering-college crisis response exercise: After-action review and controlled release",
+          "url": "sources/exercise_protocol.md",
+          "valid_until": null,
+          "version": "exercise-v5"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C02"
+          ],
+          "corpus": "public_health",
+          "id": "WHO-PFA-2011-OVERVIEW",
+          "issued": "2011-10-02",
+          "issuer": "WHO; War Trauma Foundation; World Vision International",
+          "jurisdiction": "international",
+          "locator": "Overview, paragraph 1, sentence 3",
+          "policy_key": "WHO-PFA-2011-overview",
+          "sha256": "3a5e6ad0400e95e22944f8b30a803692d80fe1c676a2f1d5773e0375ae048035",
+          "source_id": "WHO-PFA-2011",
+          "superseded": false,
+          "synthetic": false,
+          "text": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities.",
+          "title": "Psychological first aid: Guide for field workers â€” publication overview",
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "valid_until": null,
+          "version": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+        },
+        {
+          "approved": true,
+          "chapter_ids": [
+            "C02"
+          ],
+          "corpus": "public_health",
+          "id": "WHO-CRISIS-2021-OVERVIEW",
+          "issued": "2021-06-09",
+          "issuer": "World Health Organization",
+          "jurisdiction": "international",
+          "locator": "Overview, paragraph 1, sentence 2",
+          "policy_key": "WHO-CRISIS-2021-overview",
+          "sha256": "b832ad08887ab2732d3838f6e5e00229b6f5da5ae7937b5d529db2fe8cede501",
+          "source_id": "WHO-CRISIS-2021",
+          "superseded": false,
+          "synthetic": false,
+          "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+          "title": "Mental health crisis services: promoting person-centred and rights-based approaches â€” publication overview",
+          "url": "https://www.who.int/publications/i/item/9789240025721",
+          "valid_until": null,
+          "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+        }
+      ],
+      "scenario": {
+        "as_of": "2026-12-12",
+        "facts": {
+          "author_role": "Exercise coordinator",
+          "data_class": "synthetic_only",
+          "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+          "exercise_event": "A fictional staff observer reports a scripted wellness concern during a campus tabletop exercise.",
+          "review_role": "Human response lead and policy reviewer"
+        },
+        "id": "college-exercise-001",
+        "jurisdiction": "EXERCISE",
+        "required_sources": [
+          "EXERCISE-PROTOCOL"
+        ],
+        "setting": "engineering_college",
+        "synthetic": true,
+        "unresolved_questions": []
+      },
+      "settings": {
+        "context_cushion": 1000,
+        "context_tokens": 16000,
+        "http_attempts": 3,
+        "http_timeout": 30,
+        "min_output_tokens": 256,
+        "min_score": 0.12,
+        "model": "",
+        "output_tokens": 1800,
+        "provider": "mock",
+        "publication_threshold": 85,
+        "revisions": 1,
+        "top_k": 3
+      },
+      "versions": {
+        "EXERCISE-PROTOCOL": "exercise-v5",
+        "WHO-CRISIS-2021": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11",
+        "WHO-PFA-2011": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+      }
+    },
+    "summary": {
+      "audited_chapters": 7,
+      "coverage": 1.0,
+      "issues": [],
+      "operational_approval": false,
+      "planned_chapters": 7,
+      "review_bundle_publishable": true,
+      "score": 100.0,
+      "score_denominator": "all planned chapters; missing audits contribute zero",
+      "semantic_review": "pending",
+      "status": "ready_for_human_review",
+      "threshold": 85
+    }
+  },
+  "sha256": "9e35a37b1a0843f838750d052ba56bc661762c448b6d3120b8b8b2881ea7fa92"
+}

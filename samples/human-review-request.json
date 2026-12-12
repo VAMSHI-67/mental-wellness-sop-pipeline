@@ -1,0 +1,141 @@
+{
+  "claims": [
+    {
+      "action": "Before a fictional exercise draft is reviewed, the human policy reviewer checks its stated audience and exclusions and records that no operational approval, patient advice or automated outreach is provided.",
+      "action_sha256": "ce094a6fa0d36e87d9d5a1081eaa59657ea8b3a2ce9c5d6f3ea8f582ce5beb90",
+      "chapter_id": "C01",
+      "evidence_ids": [
+        "C01-EX-2"
+      ],
+      "step_id": "C01-S1"
+    },
+    {
+      "action": "For this fictional engineering-college exercise, the author records scope, intended trained reviewers and exclusions; only the human policy owner may consider institutional adoption. The authoring prototype cannot approve operational use.",
+      "action_sha256": "2be6419bed7a9ec7b7221f01a40ad20e7f778805abbc10d05ff361fb5efd8ddd",
+      "chapter_id": "C01",
+      "evidence_ids": [
+        "C01-EX-1"
+      ],
+      "step_id": "C01-S2"
+    },
+    {
+      "action": "The source reviewer checks source identity, date, jurisdiction and exact locator before relying on a legal or public-health claim. This fictional template establishes no law: absent jurisdiction-specific legal evidence must remain an unresolved human review question.",
+      "action_sha256": "d2feca8b2c701e20627fee01c4c972ca846e57efe31abf73ce0729b577b6ff6a",
+      "chapter_id": "C02",
+      "evidence_ids": [
+        "C02-EX-1"
+      ],
+      "step_id": "C02-S1"
+    },
+    {
+      "action": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+      "action_sha256": "b832ad08887ab2732d3838f6e5e00229b6f5da5ae7937b5d529db2fe8cede501",
+      "chapter_id": "C02",
+      "evidence_ids": [
+        "WHO-CRISIS-2021-OVERVIEW"
+      ],
+      "step_id": "C02-S2"
+    },
+    {
+      "action": "The exercise author assigns each fictional intake record to the canonical human review role and records its exercise identifier. No identity, health history or clinical risk classification belongs in the authoring artifact.",
+      "action_sha256": "92350e75cc71f1fbc2280d07839ed10d54c0e37a2d9390f1a037e5b507e4c168",
+      "chapter_id": "C03",
+      "evidence_ids": [
+        "C03-EX-2"
+      ],
+      "step_id": "C03-S1"
+    },
+    {
+      "action": "The exercise author records a synthetic scenario identifier and the responsible review role. Intake records contain no actual student, patient or personal data and do not classify a person or recommend treatment.",
+      "action_sha256": "250f03fd8d8398d57d33d1a759da0bb4ad37f64592302eeb81e4ada5c5e8a80e",
+      "chapter_id": "C03",
+      "evidence_ids": [
+        "C03-EX-1"
+      ],
+      "step_id": "C03-S2"
+    },
+    {
+      "action": "The exercise author maintains role accountability and hands unresolved escalation ownership to the human policy reviewer. Approved institutional contacts and local handoff policy must be supplied by that reviewer; the prototype never invents contacts or performs outreach.",
+      "action_sha256": "4398585b8117c9631f961579b4a0aacbf1305da22df95a88ec106f801f804720",
+      "chapter_id": "C04",
+      "evidence_ids": [
+        "C04-EX-1"
+      ],
+      "step_id": "C04-S1"
+    },
+    {
+      "action": "At a review handoff, the exercise author records the receiving human policy role and the unresolved institutional responsibility. Missing approved contacts or responsibilities remain explicit blockers rather than generated assumptions.",
+      "action_sha256": "3b9e174d3b5de64dd94f42f59203ea5c722fdc89c69f67696bb20eff98403c85",
+      "chapter_id": "C04",
+      "evidence_ids": [
+        "C04-EX-2"
+      ],
+      "step_id": "C04-S2"
+    },
+    {
+      "action": "The human policy reviewer records whether each institutional question is unresolved or supported by an approved source. A draft cannot close a question merely because a model produces plausible wording.",
+      "action_sha256": "e753c73a970ab4bf25cde8e3c96dfb97a5a47550563fa5cba9812057bcd9823a",
+      "chapter_id": "C05",
+      "evidence_ids": [
+        "C05-EX-2"
+      ],
+      "step_id": "C05-S1"
+    },
+    {
+      "action": "The exercise author sends a policy review record, not a patient communication, to the named human review role. The record lists the unanswered question, required evidence and resolution state. The prototype performs no emergency communication.",
+      "action_sha256": "bebfb68ab744ec0a37658420adb229adc73050023f2d36a2ad4e39ba6783acd4",
+      "chapter_id": "C05",
+      "evidence_ids": [
+        "C05-EX-1"
+      ],
+      "step_id": "C05-S2"
+    },
+    {
+      "action": "Only synthetic data may enter this exercise. The privacy reviewer defines access and retention decisions before any real institutional deployment. Environment credentials are excluded from run artifacts, and provider prompts contain only inspected exercise material.",
+      "action_sha256": "e8008bf851a03b76697574f1e05242eaf5181db4907a0040d44432d96e727fe2",
+      "chapter_id": "C06",
+      "evidence_ids": [
+        "C06-EX-1"
+      ],
+      "step_id": "C06-S1"
+    },
+    {
+      "action": "The privacy reviewer documents synthetic-artifact access and retention decisions as institutional review questions. Until those decisions are approved, the exercise does not authorize collecting, sharing or retaining real personal records.",
+      "action_sha256": "2f0ca3a864fcc2886cf19c9692e53364c66d3dec28980aef981ac969b14efec5",
+      "chapter_id": "C06",
+      "evidence_ids": [
+        "C06-EX-2"
+      ],
+      "step_id": "C06-S2"
+    },
+    {
+      "action": "The reviewer preserves source versions, exact evidence locators, chapter attempts and audit findings. A source conflict, missing chapter or unresolved policy issue blocks the review bundle regardless of score; operational approval is never granted by this prototype.",
+      "action_sha256": "29502355d283b4037d1844cf3525f945284c4a530d26ec657c332a53a926f706",
+      "chapter_id": "C07",
+      "evidence_ids": [
+        "C07-EX-1"
+      ],
+      "step_id": "C07-S1"
+    },
+    {
+      "action": "For each proposed protocol change, preserve the previous evidence version and draft attempt, list affected chapter dependencies and repeat the global consistency review before releasing a human-review bundle.",
+      "action_sha256": "3983ab0855ffc6e6d18f4cbfe70cd286aeea221a3380027a5aabfdf100774208",
+      "chapter_id": "C07",
+      "evidence_ids": [
+        "C07-EX-2"
+      ],
+      "step_id": "C07-S2"
+    }
+  ],
+  "generation_complete": true,
+  "institution": "fictional exercise",
+  "jurisdiction": "EXERCISE",
+  "operational_approval": false,
+  "request_sha256": "074dc3a9469919ea7d09a75653f92369547c9277326398175d02629eba7f60c6",
+  "required_reviews": [
+    "semantic_support",
+    "institutional_policy"
+  ],
+  "run_fingerprint": "4a5947b508ce8582e88fc9aff2453b8af1a905660b48ff3dee591c5a804b8aea",
+  "structural_status": "ready_for_human_review"
+}

@@ -1,0 +1,51 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 6075
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C03",
+      "facts": {
+        "author_role": "Exercise coordinator",
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Record a scripted concern and establish human ownership without automated assessment.",
+      "steps": [
+        {
+          "action": "For the scripted concern, the observer gives the coordinator the exercise incident ID, fictional setting, observed statement or event, exercise timestamp, reporting role and actions already rehearsed. The coordinator separates observations from assumptions and omits names, contact details, health histories and risk labels. The record states that the scenario is synthetic and is awaiting a human response lead; the pipeline performs no triage or treatment recommendation.",
+          "content": "minimum concern record",
+          "evidence": [
+            "C03-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C03-S01",
+          "owner": "Exercise coordinator",
+          "record": "Recorded scripted concern metadata, observations, and synthetic status awaiting human response lead."
+        },
+        {
+          "action": "The coordinator records the response lead role, the request for acknowledgement and the facilitator-approved exercise acknowledgement interval. If acknowledgement is absent at that interval, the coordinator rehearses escalation to the facilitator-designated backup and leaves ownership unresolved until acceptance is recorded. No numerical response time, contact address or emergency sequence is invented. Urgent real-world decisions belong to trained staff using approved procedures, never to this pipeline.",
+          "content": "activation acknowledgement",
+          "evidence": [
+            "C03-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C03-S02",
+          "owner": "Exercise coordinator",
+          "record": "Recorded response lead role, acknowledgement request, exercise interval, and escalation rehearsal status."
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "a88b5155aaa32fb63eb307aa4270c06c50c98f981014c360e63e16b51c42ab00"
+}

@@ -1,0 +1,50 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 6043
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C07",
+      "facts": {
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Review the simulated response, reconcile failures and maintain versioned SOP changes.",
+      "steps": [
+        {
+          "action": "The facilitator conducts an after-action review of the fictional concern: compare the observation record, acknowledgement, escalation decision ownership, receiving acceptance, communication authorization and follow-up closure. Record delayed or missing handoffs, privacy questions and unresolved authority, with a responsible correction role. The review evaluates the exercise process, not a person or a clinical outcome.",
+          "content": "after-action accountability",
+          "evidence": [
+            "C07-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C07-S1",
+          "owner": "Exercise coordinator",
+          "record": "after-action accountability review record"
+        },
+        {
+          "action": "The policy reviewer preserves source versions, exact locators, chapter attempts and audit findings for each proposed SOP revision. Identify affected dependencies and repeat local and global review after changes. Missing chapters, required evidence, unresolved placeholders or contradictory canonical rules block a publishable review bundle regardless of average score. Deterministic success means ready for human semantic review only; the prototype never grants operational approval.",
+          "content": "release and change control",
+          "evidence": [
+            "C07-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C07-S2",
+          "owner": "Exercise coordinator",
+          "record": "release and change control review record"
+        }
+      ]
+    },
+    "index": 1,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "e57bb4af493252a2fb1763f7e051dc8c90c80fc77d893f6055e5d637cae42d03"
+}

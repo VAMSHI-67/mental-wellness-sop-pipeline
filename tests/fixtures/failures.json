@@ -1,0 +1,5 @@
+[
+  {"name": "malformed", "response": {"chapters": "not a list"}},
+  {"name": "unknown_citation", "response": {"chapters": [{"title": "Scope and limits", "claims": [{"id": "c1", "text": "Plausible text with invented evidence", "evidence": [{"source_id": "INVENTED", "locator": "S1"}]}]}]}},
+  {"name": "wrong_locator", "response": {"chapters": [{"title": "Scope and limits", "claims": [{"id": "c1", "text": "Plausible text", "evidence": [{"source_id": "EXERCISE-1", "locator": "nonexistent"}]}]}]}}
+]

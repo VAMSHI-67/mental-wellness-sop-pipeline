@@ -1,0 +1,149 @@
+[
+  {
+    "id": "C01",
+    "title": "Governance and scope",
+    "objective": "Define the authoring scope and human approval boundary.",
+    "contents": [
+      "scope declaration",
+      "approval boundary"
+    ],
+    "dependencies": [],
+    "query": "Students Services Centre governance institution guidance responsibilities",
+    "corpora": [
+      "public_health",
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "author_role",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C02",
+    "title": "Evidence and legal review",
+    "objective": "Assemble reviewable evidence without inventing applicable law.",
+    "contents": [
+      "source verification",
+      "scope review"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "legal source review guidance Students Services Centre institutional responsibilities",
+    "corpora": [
+      "legal",
+      "public_health",
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C03",
+    "title": "Synthetic intake and records",
+    "objective": "Define fictional intake documentation without assessing a person.",
+    "contents": [
+      "exercise record",
+      "record ownership"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "synthetic intake record privacy owner",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "author_role",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C04",
+    "title": "Responsibilities and handoff",
+    "objective": "Specify accountable human review and unresolved handoff ownership.",
+    "contents": [
+      "role accountability",
+      "handoff review"
+    ],
+    "dependencies": [
+      "C03"
+    ],
+    "query": "responsibilities handoff human policy owner escalation",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C05",
+    "title": "Communication and policy escalation",
+    "objective": "Route unanswered policy questions to an authorized human reviewer.",
+    "contents": [
+      "policy question",
+      "review handoff"
+    ],
+    "dependencies": [
+      "C02",
+      "C04"
+    ],
+    "query": "policy escalation unresolved question human communication",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C06",
+    "title": "Privacy and information governance",
+    "objective": "Define synthetic-only authoring data controls.",
+    "contents": [
+      "data boundary",
+      "retention review"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "privacy synthetic data access retention information",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role"
+    ]
+  },
+  {
+    "id": "C07",
+    "title": "Assurance and change control",
+    "objective": "Preserve evidence, reconcile contradictions and gate review publication.",
+    "contents": [
+      "audit record",
+      "release gate"
+    ],
+    "dependencies": [
+      "C02",
+      "C04",
+      "C05",
+      "C06"
+    ],
+    "query": "audit assurance version conflict evidence change review publication",
+    "corpora": [
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role"
+    ]
+  }
+]

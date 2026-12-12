@@ -1,0 +1,155 @@
+[
+  {
+    "id": "C01",
+    "title": "Governance and response boundaries",
+    "objective": "Define a human-led college response exercise and accountable roles.",
+    "contents": [
+      "activation and boundaries",
+      "response accountability"
+    ],
+    "dependencies": [],
+    "query": "governance response exercise scope accountability human",
+    "corpora": [
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "author_role",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C02",
+    "title": "Evidence and local policy prerequisites",
+    "objective": "Separate verified source context from proposed exercise procedures and unresolved local authority.",
+    "contents": [
+      "source verification",
+      "local adoption prerequisites"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "source evidence legal jurisdiction policy provenance review",
+    "corpora": [
+      "legal",
+      "public_health",
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C03",
+    "title": "Concern intake and exercise activation",
+    "objective": "Record a scripted concern and establish human ownership without automated assessment.",
+    "contents": [
+      "minimum concern record",
+      "activation acknowledgement"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "synthetic concern intake record activation acknowledgement owner",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "author_role",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C04",
+    "title": "Human escalation and professional handoff",
+    "objective": "Maintain accountable human decision ownership and a documented receiving handoff.",
+    "contents": [
+      "response lead decision record",
+      "receiving handoff acceptance"
+    ],
+    "dependencies": [
+      "C03"
+    ],
+    "query": "response responsibilities professional handoff escalation acceptance owner",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C05",
+    "title": "Communication and continuity of support",
+    "objective": "Define controlled staff communication and accountable follow-up within the tabletop exercise.",
+    "contents": [
+      "authorized communication record",
+      "follow-up and closure"
+    ],
+    "dependencies": [
+      "C02",
+      "C04"
+    ],
+    "query": "communication policy escalation follow-up closure human review",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C06",
+    "title": "Privacy and incident record controls",
+    "objective": "Constrain exercise records and identify privacy approvals needed before real use.",
+    "contents": [
+      "minimum data and access",
+      "retention and disclosure review"
+    ],
+    "dependencies": [
+      "C01"
+    ],
+    "query": "privacy synthetic data record access retention information",
+    "corpora": [
+      "institutional"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role",
+      "emergency_sequence"
+    ]
+  },
+  {
+    "id": "C07",
+    "title": "After-action review and controlled release",
+    "objective": "Review the simulated response, reconcile failures and maintain versioned SOP changes.",
+    "contents": [
+      "after-action accountability",
+      "release and change control"
+    ],
+    "dependencies": [
+      "C02",
+      "C04",
+      "C05",
+      "C06"
+    ],
+    "query": "audit assurance version conflict evidence after-action review publication",
+    "corpora": [
+      "templates"
+    ],
+    "required_facts": [
+      "data_class",
+      "review_role",
+      "emergency_sequence"
+    ]
+  }
+]

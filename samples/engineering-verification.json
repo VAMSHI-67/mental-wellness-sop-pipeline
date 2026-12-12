@@ -1,0 +1,91 @@
+{
+  "python": "3.13.5",
+  "method": "new copy + fresh venv + offline empty-requirements install + real subprocesses",
+  "privacy": "Temporary account paths explicitly redacted",
+  "results": [
+    {
+      "command": "python -m pip install --no-index -r requirements.txt",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "human_review_required: <TEMP>\\tmpi2bgk199\\out/sop.md; structural score 100/100\nFAILED: Output path exists; choose a new --out directory (no overwrite)\nready_for_human_review: <TEMP>/tmpbjuf_2ac/out/sop.md; score=100; operational_approval=false\nready_for_human_review: <TEMP>/tmpcc9uy4oc/batch/000-5ac3cd52e0/sop.md; score=100.0; operational_approval=false\nhuman_review_required: <TEMP>/tmpcc9uy4oc/batch/002-de41a8ff55/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": "test_combined_failure_retains_audits_lineage_and_blocks_bundle (test_final_brief.FinalBriefTests.test_combined_failure_retains_audits_lineage_and_blocks_bundle) ... ok\ntest_response_sample_covers_handoff_and_exact_local_locator (test_final_brief.FinalBriefTests.test_response_sample_covers_handoff_and_exact_local_locator) ... ok\ntest_auth_failure_not_retried_or_key_exposed (test_gemini.GeminiTests.test_auth_failure_not_retried_or_key_exposed) ... ok\ntest_blocked_and_truncated_candidates_rejected (test_gemini.GeminiTests.test_blocked_and_truncated_candidates_rejected) ... ok\ntest_malformed_json_rejected (test_gemini.GeminiTests.test_malformed_json_rejected) ... ok\ntest_missing_credentials_and_unsafe_model_rejected (test_gemini.GeminiTests.test_missing_credentials_and_unsafe_model_rejected) ... ok\ntest_request_schema_budget_and_header (test_gemini.GeminiTests.test_request_schema_budget_and_header) ... ok\ntest_schema_overhead_budget_rejected_before_network (test_gemini.GeminiTests.test_schema_overhead_budget_rejected_before_network) ... ok\ntest_simulated_gemini_full_workflow (test_gemini.GeminiTests.test_simulated_gemini_full_workflow) ... ok\ntest_timeout_exhaustion (test_gemini.GeminiTests.test_timeout_exhaustion) ... ok\ntest_transient_retry_can_recover (test_gemini.GeminiTests.test_transient_retry_can_recover) ... ok\ntest_unavailable_generation_model_has_actionable_404_without_retry (test_gemini.GeminiTests.test_unavailable_generation_model_has_actionable_404_without_retry) ... ok\ntest_anthropic_auth_failure_is_not_retried (test_integrations.IntegrationTests.test_anthropic_auth_failure_is_not_retried) ... ok\ntest_anthropic_request_and_structured_response (test_integrations.IntegrationTests.test_anthropic_request_and_structured_response) ... ok\ntest_anthropic_timeout_and_incomplete_response (test_integrations.IntegrationTests.test_anthropic_timeout_and_incomplete_response) ... ok\ntest_export_omits_nonvisible_records_and_redacts_contacts (test_integrations.IntegrationTests.test_export_omits_nonvisible_records_and_redacts_contacts) ... ok\ntest_human_receipt_is_bound_complete_and_not_authority_certification (test_integrations.IntegrationTests.test_human_receipt_is_bound_complete_and_not_authority_certification) ... ok\ntest_incomplete_human_semantic_review_cannot_pass (test_integrations.IntegrationTests.test_incomplete_human_semantic_review_cannot_pass) ... ok\ntest_india_parent_scope_and_undated_sources (test_integrations.IntegrationTests.test_india_parent_scope_and_undated_sources) ... ok\ntest_valid_generation_with_review_findings_is_not_success_exit (test_live_verifier.LiveVerificationTests.test_valid_generation_with_review_findings_is_not_success_exit) ... ok\ntest_http_permanent_not_retried (test_pipeline.AdapterTests.test_http_permanent_not_retried) ... ok\ntest_invalid_provider_envelope (test_pipeline.AdapterTests.test_invalid_provider_envelope) ... ok\ntest_request_contract_simulated (test_pipeline.AdapterTests.test_request_contract_simulated) ... ok\ntest_timeout_is_bounded_and_actionable (test_pipeline.AdapterTests.test_timeout_is_bounded_and_actionable) ... ok\ntest_transient_http_recovers (test_pipeline.AdapterTests.test_transient_http_recovers) ... ok\ntest_citation_not_available_to_drafting_rejected (test_pipeline.PipelineTests.test_citation_not_available_to_drafting_rejected) ... ok\ntest_end_to_end_repeatable_without_network (test_pipeline.PipelineTests.test_end_to_end_repeatable_without_network) ... ok\ntest_high_score_missing_evidence_is_blocked (test_pipeline.PipelineTests.test_high_score_missing_evidence_is_blocked) ... ok\ntest_malformed_and_citation_failures (test_pipeline.PipelineTests.test_malformed_and_citation_failures) ... ok\ntest_no_overwrite_and_exit_codes (test_pipeline.PipelineTests.test_no_overwrite_and_exit_codes) ... ok\ntest_non_synthetic_rejected (test_pipeline.PipelineTests.test_non_synthetic_rejected) ... ok\ntest_structurally_successful_fixture (test_pipeline.PipelineTests.test_structurally_successful_fixture) ... ok\ntest_trace_sample_claim_to_exact_local_section (test_pipeline.PipelineTests.test_trace_sample_claim_to_exact_local_section) ... ok\ntest_audit_detects_artifact_tampering (test_review.ReviewTests.test_audit_detects_artifact_tampering) ... ok\ntest_background_evidence_is_actually_cited (test_review.ReviewTests.test_background_evidence_is_actually_cited) ... ok\ntest_bounded_revisions_record_reasons_and_can_recover (test_review.ReviewTests.test_bounded_revisions_record_reasons_and_can_recover) ... ok\ntest_malformed_envelope_type_is_actionable (test_review.ReviewTests.test_malformed_envelope_type_is_actionable) ... ok\ntest_plausible_claim_with_valid_id_is_flagged (test_review.ReviewTests.test_plausible_claim_with_valid_id_is_flagged) ... ok\ntest_revision_limit_and_nonrepairable_policy_gap (test_review.ReviewTests.test_revision_limit_and_nonrepairable_policy_gap) ... ok\ntest_cli_config_precedence_and_mock_ignores_model_environment (test_system.ContractBoundaryTests.test_cli_config_precedence_and_mock_ignores_model_environment) ... ok\ntest_dotenv_does_not_override_environment_and_rejects_shell_content (test_system.ContractBoundaryTests.test_dotenv_does_not_override_environment_and_rejects_shell_content) ... ok\ntest_exact_content_mapping_rejects_duplicate_coverage (test_system.ContractBoundaryTests.test_exact_content_mapping_rejects_duplicate_coverage) ... ok\ntest_ingested_index_roundtrip_and_tamper_rejection (test_system.ContractBoundaryTests.test_ingested_index_roundtrip_and_tamper_rejection) ... ok\ntest_rubric_weights_and_role_conflicts_are_hard_gates (test_system.ContractBoundaryTests.test_rubric_weights_and_role_conflicts_are_hard_gates) ... ok\ntest_audit_failure_does_not_stop_unrelated_work (test_system.SystemTests.test_audit_failure_does_not_stop_unrelated_work) ... ok\ntest_batch_continues_after_invalid_scenario_and_reports_exits (test_system.SystemTests.test_batch_continues_after_invalid_scenario_and_reports_exits) ... ok\ntest_catalog_checksum_and_plan_cycle_rejected (test_system.SystemTests.test_catalog_checksum_and_plan_cycle_rejected) ... ok\ntest_complete_repeatable_offline_and_resume_idempotent (test_system.SystemTests.test_complete_repeatable_offline_and_resume_idempotent) ... ok\ntest_conflict_supersession_jurisdiction_and_injection (test_system.SystemTests.test_conflict_supersession_jurisdiction_and_injection) ... ok\ntest_context_budget_dynamic_cap_and_failure (test_system.SystemTests.test_context_budget_dynamic_cap_and_failure) ... ok\ntest_cross_chapter_contradiction_and_publication_revocation (test_system.SystemTests.test_cross_chapter_contradiction_and_publication_revocation) ... ok\ntest_generate_then_audit_without_model_calls (test_system.SystemTests.test_generate_then_audit_without_model_calls) ... ok\ntest_legal_international_does_not_establish_local_law (test_system.SystemTests.test_legal_international_does_not_establish_local_law) ... ok\ntest_lock_prevents_concurrent_writers (test_system.SystemTests.test_lock_prevents_concurrent_writers) ... ok\ntest_malformed_output_and_timeout_isolate_independent_chapters (test_system.SystemTests.test_malformed_output_and_timeout_isolate_independent_chapters) ... ok\ntest_missing_source_overrides_high_score (test_system.SystemTests.test_missing_source_overrides_high_score) ... ok\ntest_no_adequate_evidence_abstains (test_system.SystemTests.test_no_adequate_evidence_abstains) ... ok\ntest_provider_output_cap_and_truncation (test_system.SystemTests.test_provider_output_cap_and_truncation) ... ok\ntest_repeated_placeholder_is_bounded_and_unpublishable (test_system.SystemTests.test_repeated_placeholder_is_bounded_and_unpublishable) ... ok\ntest_resume_after_interruption_preserves_generated_handoff (test_system.SystemTests.test_resume_after_interruption_preserves_generated_handoff) ... ok\ntest_stale_checkpoint_and_corrupt_attempt_rejected (test_system.SystemTests.test_stale_checkpoint_and_corrupt_attempt_rejected) ... ok\ntest_stale_static_version_blocks (test_system.SystemTests.test_stale_static_version_blocks) ... ok\ntest_targeted_repair_preserves_unrelated_bytes_and_reaudits (test_system.SystemTests.test_targeted_repair_preserves_unrelated_bytes_and_reaudits) ... ok\ntest_unsupported_claim_and_unknown_citation_gate (test_system.SystemTests.test_unsupported_claim_and_unknown_citation_gate) ... ok\n\n----------------------------------------------------------------------\nRan 64 tests in 6.164s\n\nOK\n"
+    },
+    {
+      "command": "python -m wellness_sop.app --provider mock --mode both --out runs/demo",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/demo/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --mode audit --out runs/demo --trace C02-S2",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/demo/sop.md; score=100.0; operational_approval=false\n[\n  {\n    \"step_id\": \"C02-S2\",\n    \"chunk_id\": \"C02-EX-2\",\n    \"locator\": \"C02 Evidence and local policy prerequisites / local adoption prerequisites / paragraph 2\",\n    \"source_id\": \"EXERCISE-PROTOCOL\",\n    \"title\": \"Fictional engineering-college crisis response exercise: Evidence and local policy prerequisites\",\n    \"issuer\": \"Fictional exercise team \\u2014 no legal authority\",\n    \"version\": \"exercise-v5\",\n    \"issued\": \"2026-12-12\",\n    \"url\": \"sources/exercise_protocol.md\",\n    \"corpus\": \"templates\",\n    \"synthetic\": true,\n    \"text_match\": true,\n    \"semantic_support\": \"human_review_required\"\n  }\n]\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --resume --out runs/demo",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/demo/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --mode generate --out runs/staged",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "generated_unaudited: runs/staged/sop.md; score=None; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --mode audit --out runs/staged",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/staged/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --resume --repair C06 --out runs/staged",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/staged/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --scenario scenarios/college_policy_gap.json --out runs/policy-gap",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout": "human_review_required: runs/policy-gap/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --batch scenarios/batch.json --out runs/batch",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout": "ready_for_human_review: runs/batch/000-3522364776/sop.md; score=100.0; operational_approval=false\nhuman_review_required: runs/batch/001-f5f8297865/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.catalog --manifest sources/evidence.json --out runs/index-v1.json",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "Indexed 16 provenance-preserving sections; checksum=d5087bd9cfaf3a86c682f60fea9621589176b16276b32f7072eda5a45f84ef45\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.app --catalog runs/index-v1.json --out runs/from-index",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "ready_for_human_review: runs/from-index/sop.md; score=100.0; operational_approval=false\n",
+      "stderr": ""
+    }
+  ]
+}

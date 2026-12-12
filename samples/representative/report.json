@@ -1,0 +1,488 @@
+{
+  "attempts": [
+    {
+      "attempt": 0,
+      "draft": {
+        "chapters": [
+          {
+            "claims": [
+              {
+                "evidence": [
+                  {
+                    "locator": "S1 Scope",
+                    "source_id": "EXERCISE-1"
+                  }
+                ],
+                "id": "claim-1",
+                "text": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision."
+              },
+              {
+                "evidence": [
+                  {
+                    "locator": "Overview, paragraph 1, sentence 3",
+                    "source_id": "WHO-PFA-2011"
+                  }
+                ],
+                "id": "claim-6",
+                "text": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities."
+              },
+              {
+                "evidence": [
+                  {
+                    "locator": "Overview, paragraph 1, sentence 2",
+                    "source_id": "WHO-CRISIS-2021"
+                  }
+                ],
+                "id": "claim-7",
+                "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion."
+              }
+            ],
+            "title": "Scope and limits"
+          },
+          {
+            "claims": [
+              {
+                "evidence": [
+                  {
+                    "locator": "S2 Responsibilities",
+                    "source_id": "EXERCISE-1"
+                  }
+                ],
+                "id": "claim-2",
+                "text": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals."
+              }
+            ],
+            "title": "Responsibilities"
+          },
+          {
+            "claims": [
+              {
+                "evidence": [
+                  {
+                    "locator": "S3 Handoff",
+                    "source_id": "EXERCISE-1"
+                  }
+                ],
+                "id": "claim-3",
+                "text": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach."
+              }
+            ],
+            "title": "Escalation and handoff"
+          },
+          {
+            "claims": [
+              {
+                "evidence": [
+                  {
+                    "locator": "S4 Privacy",
+                    "source_id": "EXERCISE-1"
+                  }
+                ],
+                "id": "claim-4",
+                "text": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text."
+              }
+            ],
+            "title": "Privacy"
+          },
+          {
+            "claims": [
+              {
+                "evidence": [
+                  {
+                    "locator": "S5 Audit",
+                    "source_id": "EXERCISE-1"
+                  }
+                ],
+                "id": "claim-5",
+                "text": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+              }
+            ],
+            "title": "Audit and review"
+          }
+        ]
+      },
+      "findings": [],
+      "revision_reasons": [],
+      "selection": {
+        "source_ids": [
+          "EXERCISE-1",
+          "WHO-PFA-2011",
+          "WHO-CRISIS-2021"
+        ]
+      },
+      "status": "draft_ready_for_human_review"
+    }
+  ],
+  "catalog_snapshot": [
+    {
+      "id": "EXERCISE-1",
+      "issuing_body": "Fictional exercise team (not an authority)",
+      "kind": "synthetic",
+      "sections": {
+        "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+        "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+        "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+        "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+        "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+      },
+      "title": "Synthetic exercise policy",
+      "url": "sources/synthetic-policy.md",
+      "version": "fixture-v2; fictional authoring protocol, no legal authority"
+    },
+    {
+      "id": "WHO-PFA-2011",
+      "issuing_body": "WHO; War Trauma Foundation; World Vision International",
+      "kind": "primary",
+      "sections": {
+        "Overview, paragraph 1, sentence 3": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities."
+      },
+      "title": "Psychological first aid: Guide for field workers — publication overview",
+      "url": "https://www.who.int/publications/i/item/9789241548205",
+      "version": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+    },
+    {
+      "id": "WHO-CRISIS-2021",
+      "issuing_body": "World Health Organization",
+      "kind": "primary",
+      "sections": {
+        "Overview, paragraph 1, sentence 2": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion."
+      },
+      "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+      "url": "https://www.who.int/publications/i/item/9789240025721",
+      "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+    }
+  ],
+  "citations": [
+    {
+      "catalog_supported_claim": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+      "catalog_text_match": true,
+      "chapter": "Scope and limits",
+      "claim": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+      "claim_id": "claim-1",
+      "locator": "S1 Scope",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "EXERCISE-1",
+        "issuing_body": "Fictional exercise team (not an authority)",
+        "kind": "synthetic",
+        "sections": {
+          "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+          "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+          "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+          "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+          "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+        },
+        "title": "Synthetic exercise policy",
+        "url": "sources/synthetic-policy.md",
+        "version": "fixture-v2; fictional authoring protocol, no legal authority"
+      }
+    },
+    {
+      "catalog_supported_claim": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities.",
+      "catalog_text_match": true,
+      "chapter": "Scope and limits",
+      "claim": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities.",
+      "claim_id": "claim-6",
+      "locator": "Overview, paragraph 1, sentence 3",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "WHO-PFA-2011",
+        "issuing_body": "WHO; War Trauma Foundation; World Vision International",
+        "kind": "primary",
+        "sections": {
+          "Overview, paragraph 1, sentence 3": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities."
+        },
+        "title": "Psychological first aid: Guide for field workers — publication overview",
+        "url": "https://www.who.int/publications/i/item/9789241548205",
+        "version": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+      }
+    },
+    {
+      "catalog_supported_claim": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+      "catalog_text_match": true,
+      "chapter": "Scope and limits",
+      "claim": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+      "claim_id": "claim-7",
+      "locator": "Overview, paragraph 1, sentence 2",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "WHO-CRISIS-2021",
+        "issuing_body": "World Health Organization",
+        "kind": "primary",
+        "sections": {
+          "Overview, paragraph 1, sentence 2": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion."
+        },
+        "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+        "url": "https://www.who.int/publications/i/item/9789240025721",
+        "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+      }
+    },
+    {
+      "catalog_supported_claim": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+      "catalog_text_match": true,
+      "chapter": "Responsibilities",
+      "claim": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+      "claim_id": "claim-2",
+      "locator": "S2 Responsibilities",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "EXERCISE-1",
+        "issuing_body": "Fictional exercise team (not an authority)",
+        "kind": "synthetic",
+        "sections": {
+          "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+          "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+          "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+          "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+          "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+        },
+        "title": "Synthetic exercise policy",
+        "url": "sources/synthetic-policy.md",
+        "version": "fixture-v2; fictional authoring protocol, no legal authority"
+      }
+    },
+    {
+      "catalog_supported_claim": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+      "catalog_text_match": true,
+      "chapter": "Escalation and handoff",
+      "claim": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+      "claim_id": "claim-3",
+      "locator": "S3 Handoff",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "EXERCISE-1",
+        "issuing_body": "Fictional exercise team (not an authority)",
+        "kind": "synthetic",
+        "sections": {
+          "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+          "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+          "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+          "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+          "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+        },
+        "title": "Synthetic exercise policy",
+        "url": "sources/synthetic-policy.md",
+        "version": "fixture-v2; fictional authoring protocol, no legal authority"
+      }
+    },
+    {
+      "catalog_supported_claim": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+      "catalog_text_match": true,
+      "chapter": "Privacy",
+      "claim": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+      "claim_id": "claim-4",
+      "locator": "S4 Privacy",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "EXERCISE-1",
+        "issuing_body": "Fictional exercise team (not an authority)",
+        "kind": "synthetic",
+        "sections": {
+          "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+          "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+          "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+          "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+          "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+        },
+        "title": "Synthetic exercise policy",
+        "url": "sources/synthetic-policy.md",
+        "version": "fixture-v2; fictional authoring protocol, no legal authority"
+      }
+    },
+    {
+      "catalog_supported_claim": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review.",
+      "catalog_text_match": true,
+      "chapter": "Audit and review",
+      "claim": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review.",
+      "claim_id": "claim-5",
+      "locator": "S5 Audit",
+      "semantic_support": "human_review_required",
+      "source": {
+        "id": "EXERCISE-1",
+        "issuing_body": "Fictional exercise team (not an authority)",
+        "kind": "synthetic",
+        "sections": {
+          "S1 Scope": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision.",
+          "S2 Responsibilities": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals.",
+          "S3 Handoff": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach.",
+          "S4 Privacy": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text.",
+          "S5 Audit": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+        },
+        "title": "Synthetic exercise policy",
+        "url": "sources/synthetic-policy.md",
+        "version": "fixture-v2; fictional authoring protocol, no legal authority"
+      }
+    }
+  ],
+  "configuration": {
+    "max_revisions": 0,
+    "model": null,
+    "provider": "MockProvider",
+    "rubric_version": "structural-v1"
+  },
+  "draft": {
+    "chapters": [
+      {
+        "claims": [
+          {
+            "evidence": [
+              {
+                "locator": "S1 Scope",
+                "source_id": "EXERCISE-1"
+              }
+            ],
+            "id": "claim-1",
+            "text": "This exercise drafts SOP text for trained human reviewers using synthetic scenarios only. The author records the exercise ID, intended audience and exclusions before drafting. This prototype does not assess an individual, deliver patient-facing advice, authorize operational use or contact anyone. Background guidance informs authoring context; it does not establish local legal compliance. Any future institutional adoption is a separate human decision."
+          },
+          {
+            "evidence": [
+              {
+                "locator": "Overview, paragraph 1, sentence 3",
+                "source_id": "WHO-PFA-2011"
+              }
+            ],
+            "id": "claim-6",
+            "text": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities."
+          },
+          {
+            "evidence": [
+              {
+                "locator": "Overview, paragraph 1, sentence 2",
+                "source_id": "WHO-CRISIS-2021"
+              }
+            ],
+            "id": "claim-7",
+            "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion."
+          }
+        ],
+        "title": "Scope and limits"
+      },
+      {
+        "claims": [
+          {
+            "evidence": [
+              {
+                "locator": "S2 Responsibilities",
+                "source_id": "EXERCISE-1"
+              }
+            ],
+            "id": "claim-2",
+            "text": "The exercise author prepares the source catalog, checks scenario declarations and runs the pipeline. A source reviewer verifies document identity, version, exact locator and claim support. The designated human policy owner resolves local responsibilities and institutional questions. A privacy reviewer checks the proposed information-handling rules. The final reviewer records open findings; pipeline completion alone grants none of these approvals."
+          }
+        ],
+        "title": "Responsibilities"
+      },
+      {
+        "claims": [
+          {
+            "evidence": [
+              {
+                "locator": "S3 Handoff",
+                "source_id": "EXERCISE-1"
+              }
+            ],
+            "id": "claim-3",
+            "text": "The exercise author records unresolved escalation ownership and handoff requirements as review findings. The human policy owner must supply an approved pathway, role ownership and contact-directory governance before any institutional use. Do not invent contact details or infer emergency procedures from a model response. Record the question, responsible review role, evidence needed and resolution state in the review handoff. The prototype performs no clinical triage and no outreach."
+          }
+        ],
+        "title": "Escalation and handoff"
+      },
+      {
+        "claims": [
+          {
+            "evidence": [
+              {
+                "locator": "S4 Privacy",
+                "source_id": "EXERCISE-1"
+              }
+            ],
+            "id": "claim-4",
+            "text": "The exercise accepts synthetic inputs only. The author inspects scenario and catalog text for real student, patient or personal records before running either provider. Live mode sends reviewed synthetic content to the configured provider. Credentials remain in environment variables and must not appear in artifacts or transcripts. Retention, access control and jurisdiction-specific disclosure rules remain questions for the institutional privacy owner rather than assumptions embedded in generated text."
+          }
+        ],
+        "title": "Privacy"
+      },
+      {
+        "claims": [
+          {
+            "evidence": [
+              {
+                "locator": "S5 Audit",
+                "source_id": "EXERCISE-1"
+              }
+            ],
+            "id": "claim-5",
+            "text": "The exercise reviewer checks every material claim against its cited section and records unresolved issues. Preserve the scenario, selected evidence IDs, source versions, draft attempts, citation report, findings and provider configuration with the run. Validate citation availability and exact locators before comparing scores. Review semantic support and local applicability independently. A high structural score never overrides missing required evidence, unresolved policy questions or the need for human review."
+          }
+        ],
+        "title": "Audit and review"
+      }
+    ]
+  },
+  "findings": [],
+  "input_sha256": "50afcfcc9f2bd4f3b32804a1cf543b1b86908b0e6d1654785f70357bc7dd92b8",
+  "operational_approval": false,
+  "review": {
+    "critical_gate": "structural_checks_passed",
+    "maximum": 100,
+    "rubric": [
+      {
+        "dimension": "evidence_traceability",
+        "maximum": 25,
+        "reason": "IDs, locators and drafting availability checked; support needs human review",
+        "score": 25
+      },
+      {
+        "dimension": "completeness",
+        "maximum": 20,
+        "reason": "Required chapter presence only",
+        "score": 20
+      },
+      {
+        "dimension": "responsibilities",
+        "maximum": 15,
+        "reason": "Chapter present; role adequacy needs human review",
+        "score": 15
+      },
+      {
+        "dimension": "handoff",
+        "maximum": 15,
+        "reason": "Chapter present; local pathway needs human review",
+        "score": 15
+      },
+      {
+        "dimension": "privacy",
+        "maximum": 15,
+        "reason": "Chapter present; compliance needs human review",
+        "score": 15
+      },
+      {
+        "dimension": "auditability",
+        "maximum": 10,
+        "reason": "Structured claims and catalog snapshot retained",
+        "score": 10
+      }
+    ],
+    "semantic_review": "pending",
+    "total": 100
+  },
+  "scenario": {
+    "id": "fictional-training-sop-001",
+    "required_evidence": [
+      "EXERCISE-1",
+      "WHO-PFA-2011",
+      "WHO-CRISIS-2021"
+    ],
+    "scope": "Synthetic authoring exercise for trained human reviewers. International background guidance only; no claim of jurisdiction-specific legal compliance. No individual assessment, outreach or operational authorization.",
+    "synthetic": true,
+    "unresolved_questions": []
+  },
+  "selection": {
+    "source_ids": [
+      "EXERCISE-1",
+      "WHO-PFA-2011",
+      "WHO-CRISIS-2021"
+    ]
+  },
+  "status": "draft_ready_for_human_review"
+}

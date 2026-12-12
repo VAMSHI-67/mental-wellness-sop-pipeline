@@ -1,0 +1,1136 @@
+{
+  "chapters": {
+    "C01": {
+      "attempts": [
+        {
+          "path": "attempts/C01/000.json",
+          "sha256": "a832366d4cd46210021fa89f80e73407e7c2bf98882b5c5bf369e060b64111c7"
+        }
+      ],
+      "audit": {
+        "citations": [
+          {
+            "chunk_id": "UGC-HEI-SSC",
+            "corpus": "public_health",
+            "issued": null,
+            "issuer": "University Grants Commission",
+            "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+            "semantic_support": "human_review_required",
+            "source_id": "UGC-HEI-SSC",
+            "step_id": "C01-S1",
+            "synthetic": false,
+            "text_match": true,
+            "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+            "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+            "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+          },
+          {
+            "chunk_id": "UGC-HEI-SSC",
+            "corpus": "public_health",
+            "issued": null,
+            "issuer": "University Grants Commission",
+            "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+            "semantic_support": "human_review_required",
+            "source_id": "UGC-HEI-SSC",
+            "step_id": "C01-S2",
+            "synthetic": false,
+            "text_match": true,
+            "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+            "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+            "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+          }
+        ],
+        "issues": [],
+        "operational_approval": false,
+        "rubric": [
+          {
+            "anchor": "met",
+            "parameter": "evidence_coverage",
+            "reason": "All steps cite available evidence",
+            "score": 15,
+            "weight": 15
+          },
+          {
+            "anchor": "met",
+            "parameter": "support_alignment",
+            "reason": "Actions exactly match curated support text; entailment remains human",
+            "score": 15,
+            "weight": 15
+          },
+          {
+            "anchor": "met",
+            "parameter": "required_contents",
+            "reason": "Exactly one step mapped to each planned content item",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "objective",
+            "reason": "Output objective matches approved plan",
+            "score": 5,
+            "weight": 5
+          },
+          {
+            "anchor": "met",
+            "parameter": "responsibilities",
+            "reason": "Every step has a non-placeholder owner",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "handoff",
+            "reason": "Every step has a non-placeholder handoff",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "privacy",
+            "reason": "Canonical privacy rule retained without contradiction",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "auditability",
+            "reason": "Every step names a non-placeholder record",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "canonical_consistency",
+            "reason": "Required facts match canonical scenario",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "clarity",
+            "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+            "score": 5,
+            "weight": 5
+          }
+        ],
+        "score": 100,
+        "semantic_review": "pending"
+      },
+      "draft": {
+        "chapter_id": "C01",
+        "facts": {
+          "author_role": "Exercise SOP author",
+          "data_class": "synthetic_only",
+          "review_role": "Human policy reviewer"
+        },
+        "objective": "Define the authoring scope and human approval boundary.",
+        "steps": [
+          {
+            "action": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+            "content": "scope declaration",
+            "evidence": [
+              "UGC-HEI-SSC"
+            ],
+            "handoff": "Human policy reviewer",
+            "id": "C01-S1",
+            "owner": "Exercise SOP author",
+            "record": "scope declaration review record"
+          },
+          {
+            "action": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+            "content": "approval boundary",
+            "evidence": [
+              "UGC-HEI-SSC"
+            ],
+            "handoff": "Human policy reviewer",
+            "id": "C01-S2",
+            "owner": "Exercise SOP author",
+            "record": "approval boundary review record"
+          }
+        ]
+      },
+      "error": null,
+      "retrieval": {
+        "algorithm": "tfidf_trigram_rerank_v1",
+        "exclusions": [
+          {
+            "chunk_id": "C01-EX-1",
+            "reason": "out_of_jurisdiction"
+          },
+          {
+            "chunk_id": "C01-EX-2",
+            "reason": "out_of_jurisdiction"
+          }
+        ],
+        "hits": [
+          {
+            "chunk_id": "UGC-HEI-SSC",
+            "record": {
+              "approved": true,
+              "chapter_ids": [
+                "C01",
+                "C02",
+                "C04"
+              ],
+              "corpus": "public_health",
+              "id": "UGC-HEI-SSC",
+              "issued": null,
+              "issuer": "University Grants Commission",
+              "jurisdiction": "IN",
+              "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+              "policy_key": "UGC-HEI-SSC",
+              "sha256": "aaa62cffde4bb5e71024c6b8436c5bbb5c93c157e825adbf13b15a226db5419e",
+              "source_id": "UGC-HEI-SSC",
+              "superseded": false,
+              "synthetic": false,
+              "text": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+              "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+              "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+              "valid_until": null,
+              "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+            },
+            "score": 0.512728
+          }
+        ],
+        "issues": [],
+        "query": "Students Services Centre governance institution guidance responsibilities",
+        "top_k": 3
+      },
+      "state": "audited"
+    },
+    "C02": {
+      "attempts": [
+        {
+          "path": "attempts/C02/000.json",
+          "sha256": "119b3aea9597394374cac22494d40fc15122f851bf63338d12d225a016fbdc32"
+        }
+      ],
+      "audit": {
+        "citations": [
+          {
+            "chunk_id": "UGC-HEI-SSC",
+            "corpus": "public_health",
+            "issued": null,
+            "issuer": "University Grants Commission",
+            "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+            "semantic_support": "human_review_required",
+            "source_id": "UGC-HEI-SSC",
+            "step_id": "C02-S1",
+            "synthetic": false,
+            "text_match": true,
+            "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+            "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+            "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+          },
+          {
+            "chunk_id": "WHO-CRISIS-2021-OVERVIEW",
+            "corpus": "public_health",
+            "issued": "2021-06-09",
+            "issuer": "World Health Organization",
+            "locator": "Overview, paragraph 1, sentence 2",
+            "semantic_support": "human_review_required",
+            "source_id": "WHO-CRISIS-2021",
+            "step_id": "C02-S2",
+            "synthetic": false,
+            "text_match": true,
+            "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+            "url": "https://www.who.int/publications/i/item/9789240025721",
+            "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+          }
+        ],
+        "issues": [],
+        "operational_approval": false,
+        "rubric": [
+          {
+            "anchor": "met",
+            "parameter": "evidence_coverage",
+            "reason": "All steps cite available evidence",
+            "score": 15,
+            "weight": 15
+          },
+          {
+            "anchor": "met",
+            "parameter": "support_alignment",
+            "reason": "Actions exactly match curated support text; entailment remains human",
+            "score": 15,
+            "weight": 15
+          },
+          {
+            "anchor": "met",
+            "parameter": "required_contents",
+            "reason": "Exactly one step mapped to each planned content item",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "objective",
+            "reason": "Output objective matches approved plan",
+            "score": 5,
+            "weight": 5
+          },
+          {
+            "anchor": "met",
+            "parameter": "responsibilities",
+            "reason": "Every step has a non-placeholder owner",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "handoff",
+            "reason": "Every step has a non-placeholder handoff",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "privacy",
+            "reason": "Canonical privacy rule retained without contradiction",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "auditability",
+            "reason": "Every step names a non-placeholder record",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "canonical_consistency",
+            "reason": "Required facts match canonical scenario",
+            "score": 10,
+            "weight": 10
+          },
+          {
+            "anchor": "met",
+            "parameter": "clarity",
+            "reason": "Actions bounded to 20..1200 characters; no unresolved placeholders",
+            "score": 5,
+            "weight": 5
+          }
+        ],
+        "score": 100,
+        "semantic_review": "pending"
+      },
+      "draft": {
+        "chapter_id": "C02",
+        "facts": {
+          "data_class": "synthetic_only",
+          "review_role": "Human policy reviewer"
+        },
+        "objective": "Assemble reviewable evidence without inventing applicable law.",
+        "steps": [
+          {
+            "action": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+            "content": "source verification",
+            "evidence": [
+              "UGC-HEI-SSC"
+            ],
+            "handoff": "Human policy reviewer",
+            "id": "C02-S1",
+            "owner": "Exercise SOP author",
+            "record": "source verification review record"
+          },
+          {
+            "action": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+            "content": "scope review",
+            "evidence": [
+              "WHO-CRISIS-2021-OVERVIEW"
+            ],
+            "handoff": "Human policy reviewer",
+            "id": "C02-S2",
+            "owner": "Exercise SOP author",
+            "record": "scope review review record"
+          }
+        ]
+      },
+      "error": null,
+      "retrieval": {
+        "algorithm": "tfidf_trigram_rerank_v1",
+        "exclusions": [
+          {
+            "chunk_id": "C02-EX-1",
+            "reason": "out_of_jurisdiction"
+          },
+          {
+            "chunk_id": "IN-MHCA-2017-S23",
+            "reason": "unapproved"
+          }
+        ],
+        "hits": [
+          {
+            "chunk_id": "UGC-HEI-SSC",
+            "record": {
+              "approved": true,
+              "chapter_ids": [
+                "C01",
+                "C02",
+                "C04"
+              ],
+              "corpus": "public_health",
+              "id": "UGC-HEI-SSC",
+              "issued": null,
+              "issuer": "University Grants Commission",
+              "jurisdiction": "IN",
+              "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+              "policy_key": "UGC-HEI-SSC",
+              "sha256": "aaa62cffde4bb5e71024c6b8436c5bbb5c93c157e825adbf13b15a226db5419e",
+              "source_id": "UGC-HEI-SSC",
+              "superseded": false,
+              "synthetic": false,
+              "text": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+              "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+              "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+              "valid_until": null,
+              "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+            },
+            "score": 0.366155
+          },
+          {
+            "chunk_id": "WHO-CRISIS-2021-OVERVIEW",
+            "record": {
+              "approved": true,
+              "chapter_ids": [
+                "C02"
+              ],
+              "corpus": "public_health",
+              "id": "WHO-CRISIS-2021-OVERVIEW",
+              "issued": "2021-06-09",
+              "issuer": "World Health Organization",
+              "jurisdiction": "international",
+              "locator": "Overview, paragraph 1, sentence 2",
+              "policy_key": "WHO-CRISIS-2021-overview",
+              "sha256": "b832ad08887ab2732d3838f6e5e00229b6f5da5ae7937b5d529db2fe8cede501",
+              "source_id": "WHO-CRISIS-2021",
+              "superseded": false,
+              "synthetic": false,
+              "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+              "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+              "url": "https://www.who.int/publications/i/item/9789240025721",
+              "valid_until": null,
+              "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+            },
+            "score": 0.203161
+          }
+        ],
+        "issues": [],
+        "query": "legal source review guidance Students Services Centre institutional responsibilities",
+        "top_k": 3
+      },
+      "state": "audited"
+    },
+    "C03": {
+      "attempts": [],
+      "audit": null,
+      "draft": null,
+      "error": "Retrieval blocked: no_adequate_evidence",
+      "retrieval": {
+        "algorithm": "tfidf_trigram_rerank_v1",
+        "exclusions": [
+          {
+            "chunk_id": "C03-EX-1",
+            "reason": "out_of_jurisdiction"
+          },
+          {
+            "chunk_id": "C03-EX-2",
+            "reason": "out_of_jurisdiction"
+          },
+          {
+            "chunk_id": "CMRTC-SSR-COUNSELLING",
+            "reason": "unapproved"
+          }
+        ],
+        "hits": [],
+        "issues": [
+          "no_adequate_evidence"
+        ],
+        "query": "synthetic intake record privacy owner",
+        "top_k": 3
+      },
+      "state": "blocked"
+    },
+    "C04": {
+      "attempts": [],
+      "audit": null,
+      "draft": null,
+      "error": "dependency_unavailable",
+      "retrieval": null,
+      "state": "blocked"
+    },
+    "C05": {
+      "attempts": [],
+      "audit": null,
+      "draft": null,
+      "error": "dependency_unavailable",
+      "retrieval": null,
+      "state": "blocked"
+    },
+    "C06": {
+      "attempts": [],
+      "audit": null,
+      "draft": null,
+      "error": "Retrieval blocked: no_adequate_evidence",
+      "retrieval": {
+        "algorithm": "tfidf_trigram_rerank_v1",
+        "exclusions": [
+          {
+            "chunk_id": "C06-EX-1",
+            "reason": "out_of_jurisdiction"
+          },
+          {
+            "chunk_id": "C06-EX-2",
+            "reason": "out_of_jurisdiction"
+          }
+        ],
+        "hits": [],
+        "issues": [
+          "no_adequate_evidence"
+        ],
+        "query": "privacy synthetic data access retention information",
+        "top_k": 3
+      },
+      "state": "blocked"
+    },
+    "C07": {
+      "attempts": [],
+      "audit": null,
+      "draft": null,
+      "error": "dependency_unavailable",
+      "retrieval": null,
+      "state": "blocked"
+    }
+  },
+  "engine_version": "2.3.0",
+  "events": [
+    {
+      "chapter_id": "C01",
+      "kind": "chapter_completed",
+      "state": "audited"
+    },
+    {
+      "chapter_id": "C02",
+      "kind": "chapter_completed",
+      "state": "audited"
+    }
+  ],
+  "fingerprint": "bb04c7df5e8ab1924e64d61de4c7e3536693417babbd39327a157520c321d336",
+  "inputs": {
+    "plan": [
+      {
+        "contents": [
+          "scope declaration",
+          "approval boundary"
+        ],
+        "corpora": [
+          "public_health",
+          "templates"
+        ],
+        "dependencies": [],
+        "id": "C01",
+        "objective": "Define the authoring scope and human approval boundary.",
+        "query": "Students Services Centre governance institution guidance responsibilities",
+        "required_facts": [
+          "data_class",
+          "author_role",
+          "review_role"
+        ],
+        "title": "Governance and scope"
+      },
+      {
+        "contents": [
+          "source verification",
+          "scope review"
+        ],
+        "corpora": [
+          "legal",
+          "public_health",
+          "templates"
+        ],
+        "dependencies": [
+          "C01"
+        ],
+        "id": "C02",
+        "objective": "Assemble reviewable evidence without inventing applicable law.",
+        "query": "legal source review guidance Students Services Centre institutional responsibilities",
+        "required_facts": [
+          "data_class",
+          "review_role"
+        ],
+        "title": "Evidence and legal review"
+      },
+      {
+        "contents": [
+          "exercise record",
+          "record ownership"
+        ],
+        "corpora": [
+          "institutional"
+        ],
+        "dependencies": [
+          "C01"
+        ],
+        "id": "C03",
+        "objective": "Define fictional intake documentation without assessing a person.",
+        "query": "synthetic intake record privacy owner",
+        "required_facts": [
+          "data_class",
+          "author_role",
+          "review_role"
+        ],
+        "title": "Synthetic intake and records"
+      },
+      {
+        "contents": [
+          "role accountability",
+          "handoff review"
+        ],
+        "corpora": [
+          "institutional"
+        ],
+        "dependencies": [
+          "C03"
+        ],
+        "id": "C04",
+        "objective": "Specify accountable human review and unresolved handoff ownership.",
+        "query": "responsibilities handoff human policy owner escalation",
+        "required_facts": [
+          "data_class",
+          "review_role"
+        ],
+        "title": "Responsibilities and handoff"
+      },
+      {
+        "contents": [
+          "policy question",
+          "review handoff"
+        ],
+        "corpora": [
+          "institutional"
+        ],
+        "dependencies": [
+          "C02",
+          "C04"
+        ],
+        "id": "C05",
+        "objective": "Route unanswered policy questions to an authorized human reviewer.",
+        "query": "policy escalation unresolved question human communication",
+        "required_facts": [
+          "data_class",
+          "review_role"
+        ],
+        "title": "Communication and policy escalation"
+      },
+      {
+        "contents": [
+          "data boundary",
+          "retention review"
+        ],
+        "corpora": [
+          "institutional"
+        ],
+        "dependencies": [
+          "C01"
+        ],
+        "id": "C06",
+        "objective": "Define synthetic-only authoring data controls.",
+        "query": "privacy synthetic data access retention information",
+        "required_facts": [
+          "data_class",
+          "review_role"
+        ],
+        "title": "Privacy and information governance"
+      },
+      {
+        "contents": [
+          "audit record",
+          "release gate"
+        ],
+        "corpora": [
+          "templates"
+        ],
+        "dependencies": [
+          "C02",
+          "C04",
+          "C05",
+          "C06"
+        ],
+        "id": "C07",
+        "objective": "Preserve evidence, reconcile contradictions and gate review publication.",
+        "query": "audit assurance version conflict evidence change review publication",
+        "required_facts": [
+          "data_class",
+          "review_role"
+        ],
+        "title": "Assurance and change control"
+      }
+    ],
+    "records": [
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C01"
+        ],
+        "corpus": "templates",
+        "id": "C01-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C01 Governance and scope",
+        "policy_key": "C01-authoring-rule",
+        "sha256": "2be6419bed7a9ec7b7221f01a40ad20e7f778805abbc10d05ff361fb5efd8ddd",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "For this fictional engineering-college exercise, the author records scope, intended trained reviewers and exclusions; only the human policy owner may consider institutional adoption. The authoring prototype cannot approve operational use.",
+        "title": "Fictional engineering-college authoring protocol Governance and scope",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C02"
+        ],
+        "corpus": "templates",
+        "id": "C02-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C02 Evidence and legal review",
+        "policy_key": "C02-authoring-rule",
+        "sha256": "d2feca8b2c701e20627fee01c4c972ca846e57efe31abf73ce0729b577b6ff6a",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The source reviewer checks source identity, date, jurisdiction and exact locator before relying on a legal or public-health claim. This fictional template establishes no law: absent jurisdiction-specific legal evidence must remain an unresolved human review question.",
+        "title": "Fictional engineering-college authoring protocol Evidence and legal review",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C03"
+        ],
+        "corpus": "institutional",
+        "id": "C03-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C03 Synthetic intake and records",
+        "policy_key": "C03-authoring-rule",
+        "sha256": "250f03fd8d8398d57d33d1a759da0bb4ad37f64592302eeb81e4ada5c5e8a80e",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The exercise author records a synthetic scenario identifier and the responsible review role. Intake records contain no actual student, patient or personal data and do not classify a person or recommend treatment.",
+        "title": "Fictional engineering-college authoring protocol Synthetic intake and records",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C04"
+        ],
+        "corpus": "institutional",
+        "id": "C04-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C04 Responsibilities and handoff",
+        "policy_key": "C04-authoring-rule",
+        "sha256": "4398585b8117c9631f961579b4a0aacbf1305da22df95a88ec106f801f804720",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The exercise author maintains role accountability and hands unresolved escalation ownership to the human policy reviewer. Approved institutional contacts and local handoff policy must be supplied by that reviewer; the prototype never invents contacts or performs outreach.",
+        "title": "Fictional engineering-college authoring protocol Responsibilities and handoff",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C05"
+        ],
+        "corpus": "institutional",
+        "id": "C05-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C05 Communication and policy escalation",
+        "policy_key": "C05-authoring-rule",
+        "sha256": "bebfb68ab744ec0a37658420adb229adc73050023f2d36a2ad4e39ba6783acd4",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The exercise author sends a policy review record, not a patient communication, to the named human review role. The record lists the unanswered question, required evidence and resolution state. The prototype performs no emergency communication.",
+        "title": "Fictional engineering-college authoring protocol Communication and policy escalation",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C06"
+        ],
+        "corpus": "institutional",
+        "id": "C06-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C06 Privacy and information governance",
+        "policy_key": "C06-authoring-rule",
+        "sha256": "e8008bf851a03b76697574f1e05242eaf5181db4907a0040d44432d96e727fe2",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "Only synthetic data may enter this exercise. The privacy reviewer defines access and retention decisions before any real institutional deployment. Environment credentials are excluded from run artifacts, and provider prompts contain only inspected exercise material.",
+        "title": "Fictional engineering-college authoring protocol Privacy and information governance",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C07"
+        ],
+        "corpus": "templates",
+        "id": "C07-EX-1",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C07 Assurance and change control",
+        "policy_key": "C07-authoring-rule",
+        "sha256": "29502355d283b4037d1844cf3525f945284c4a530d26ec657c332a53a926f706",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The reviewer preserves source versions, exact evidence locators, chapter attempts and audit findings. A source conflict, missing chapter or unresolved policy issue blocks the review bundle regardless of score; operational approval is never granted by this prototype.",
+        "title": "Fictional engineering-college authoring protocol Assurance and change control",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C02"
+        ],
+        "corpus": "public_health",
+        "id": "WHO-PFA-2011-OVERVIEW",
+        "issued": "2011-10-02",
+        "issuer": "WHO; War Trauma Foundation; World Vision International",
+        "jurisdiction": "international",
+        "locator": "Overview, paragraph 1, sentence 3",
+        "policy_key": "WHO-PFA-2011-overview",
+        "sha256": "3a5e6ad0400e95e22944f8b30a803692d80fe1c676a2f1d5773e0375ae048035",
+        "source_id": "WHO-PFA-2011",
+        "superseded": false,
+        "synthetic": false,
+        "text": "The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities.",
+        "title": "Psychological first aid: Guide for field workers — publication overview",
+        "url": "https://www.who.int/publications/i/item/9789241548205",
+        "valid_until": null,
+        "version": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C02"
+        ],
+        "corpus": "public_health",
+        "id": "WHO-CRISIS-2021-OVERVIEW",
+        "issued": "2021-06-09",
+        "issuer": "World Health Organization",
+        "jurisdiction": "international",
+        "locator": "Overview, paragraph 1, sentence 2",
+        "policy_key": "WHO-CRISIS-2021-overview",
+        "sha256": "b832ad08887ab2732d3838f6e5e00229b6f5da5ae7937b5d529db2fe8cede501",
+        "source_id": "WHO-CRISIS-2021",
+        "superseded": false,
+        "synthetic": false,
+        "text": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+        "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+        "url": "https://www.who.int/publications/i/item/9789240025721",
+        "valid_until": null,
+        "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C01"
+        ],
+        "corpus": "templates",
+        "id": "C01-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C01 Governance and scope, paragraph 2",
+        "policy_key": "C01-authoring-rule-2",
+        "sha256": "ce094a6fa0d36e87d9d5a1081eaa59657ea8b3a2ce9c5d6f3ea8f582ce5beb90",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "Before a fictional exercise draft is reviewed, the human policy reviewer checks its stated audience and exclusions and records that no operational approval, patient advice or automated outreach is provided.",
+        "title": "Fictional engineering-college authoring protocol Governance and scope",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C03"
+        ],
+        "corpus": "institutional",
+        "id": "C03-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C03 Synthetic intake and records, paragraph 2",
+        "policy_key": "C03-authoring-rule-2",
+        "sha256": "92350e75cc71f1fbc2280d07839ed10d54c0e37a2d9390f1a037e5b507e4c168",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The exercise author assigns each fictional intake record to the canonical human review role and records its exercise identifier. No identity, health history or clinical risk classification belongs in the authoring artifact.",
+        "title": "Fictional engineering-college authoring protocol Synthetic intake and records",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C04"
+        ],
+        "corpus": "institutional",
+        "id": "C04-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C04 Responsibilities and handoff, paragraph 2",
+        "policy_key": "C04-authoring-rule-2",
+        "sha256": "3b9e174d3b5de64dd94f42f59203ea5c722fdc89c69f67696bb20eff98403c85",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "At a review handoff, the exercise author records the receiving human policy role and the unresolved institutional responsibility. Missing approved contacts or responsibilities remain explicit blockers rather than generated assumptions.",
+        "title": "Fictional engineering-college authoring protocol Responsibilities and handoff",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C05"
+        ],
+        "corpus": "institutional",
+        "id": "C05-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C05 Communication and policy escalation, paragraph 2",
+        "policy_key": "C05-authoring-rule-2",
+        "sha256": "e753c73a970ab4bf25cde8e3c96dfb97a5a47550563fa5cba9812057bcd9823a",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The human policy reviewer records whether each institutional question is unresolved or supported by an approved source. A draft cannot close a question merely because a model produces plausible wording.",
+        "title": "Fictional engineering-college authoring protocol Communication and policy escalation",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C06"
+        ],
+        "corpus": "institutional",
+        "id": "C06-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C06 Privacy and information governance, paragraph 2",
+        "policy_key": "C06-authoring-rule-2",
+        "sha256": "2f0ca3a864fcc2886cf19c9692e53364c66d3dec28980aef981ac969b14efec5",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "The privacy reviewer documents synthetic-artifact access and retention decisions as institutional review questions. Until those decisions are approved, the exercise does not authorize collecting, sharing or retaining real personal records.",
+        "title": "Fictional engineering-college authoring protocol Privacy and information governance",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C07"
+        ],
+        "corpus": "templates",
+        "id": "C07-EX-2",
+        "issued": "2026-12-11",
+        "issuer": "Fictional exercise team — no legal authority",
+        "jurisdiction": "EXERCISE",
+        "locator": "C07 Assurance and change control, paragraph 2",
+        "policy_key": "C07-authoring-rule-2",
+        "sha256": "3983ab0855ffc6e6d18f4cbfe70cd286aeea221a3380027a5aabfdf100774208",
+        "source_id": "EXERCISE-PROTOCOL",
+        "superseded": false,
+        "synthetic": true,
+        "text": "For each proposed protocol change, preserve the previous evidence version and draft attempt, list affected chapter dependencies and repeat the global consistency review before releasing a human-review bundle.",
+        "title": "Fictional engineering-college authoring protocol Assurance and change control",
+        "url": "sources/exercise_protocol.md",
+        "valid_until": null,
+        "version": "exercise-v4"
+      },
+      {
+        "approved": false,
+        "chapter_ids": [
+          "C02",
+          "C06"
+        ],
+        "corpus": "legal",
+        "id": "IN-MHCA-2017-S23",
+        "issued": "2017-04-07",
+        "issuer": "Parliament of India; Gazette of India",
+        "jurisdiction": "IN",
+        "locator": "Section 23(1), Right to confidentiality; official indexed PDF page 13",
+        "policy_key": "IN-MHCA-2017-S23",
+        "sha256": "d14c0a9486364db1544d28505df4d7a184571e0d1a29dc079f691082d44c7e00",
+        "source_id": "IN-MHCA-2017-S23",
+        "superseded": false,
+        "synthetic": false,
+        "text": "Section 23 of the Mental Healthcare Act, 2017 concerns the right to confidentiality. Legal reviewers must examine the complete provision and its exceptions before adapting any disclosure rule for the college.",
+        "title": "Mental Healthcare Act, 2017 (Act 10 of 2017)",
+        "url": "https://www.indiacode.nic.in/bitstream/123456789/8814/1/mental_healthcare_act%2C_2017.pdf",
+        "valid_until": null,
+        "version": "2017 enactment; full provision retrieval pending; not a consolidated-currentness certification"
+      },
+      {
+        "approved": true,
+        "chapter_ids": [
+          "C01",
+          "C02",
+          "C04"
+        ],
+        "corpus": "public_health",
+        "id": "UGC-HEI-SSC",
+        "issued": null,
+        "issuer": "University Grants Commission",
+        "jurisdiction": "IN",
+        "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+        "policy_key": "UGC-HEI-SSC",
+        "sha256": "aaa62cffde4bb5e71024c6b8436c5bbb5c93c157e825adbf13b15a226db5419e",
+        "source_id": "UGC-HEI-SSC",
+        "superseded": false,
+        "synthetic": false,
+        "text": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+        "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+        "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+        "valid_until": null,
+        "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+      },
+      {
+        "approved": false,
+        "chapter_ids": [
+          "C03",
+          "C04",
+          "C05"
+        ],
+        "corpus": "institutional",
+        "id": "CMRTC-SSR-COUNSELLING",
+        "issued": null,
+        "issuer": "CMR Technical Campus",
+        "jurisdiction": "IN-TG",
+        "locator": "Indexed PDF page 89, counselling paragraph; full PDF retrieval pending",
+        "policy_key": "CMRTC-SSR-COUNSELLING",
+        "sha256": "c72b9a51b6e8ffbeb5b93a3b1e5298d29569bb7d07bbcb3bf150faddd2ae35fd",
+        "source_id": "CMRTC-SSR-COUNSELLING",
+        "superseded": false,
+        "synthetic": false,
+        "text": "CMR Technical Campus has published a historical report describing student counselling arrangements. This report does not establish the current approved crisis-response policy or authorize operational use.",
+        "title": "CMR Technical Campus NAAC Self Study Report",
+        "url": "https://cmrtc.ac.in/wp-content/uploads/2020/04/naac_ssr_report.pdf",
+        "valid_until": null,
+        "version": "Historical undated report; URL hosted under 2020/04; current policy approval not established"
+      }
+    ],
+    "scenario": {
+      "as_of": "2026-12-11",
+      "facts": {
+        "author_role": "Exercise SOP author",
+        "data_class": "synthetic_only",
+        "institution": "CMR Technical Campus, Telangana, India",
+        "review_role": "Human policy reviewer"
+      },
+      "id": "cmrtc-india-telangana",
+      "jurisdiction": "IN-TG",
+      "required_sources": [
+        "IN-MHCA-2017-S23",
+        "UGC-HEI-SSC",
+        "CMRTC-CURRENT-APPROVED-POLICY"
+      ],
+      "setting": "engineering_college",
+      "synthetic": true,
+      "unresolved_questions": [
+        "Full primary legal text and current applicability require legal review",
+        "CMR Technical Campus current approved policy and authorized institutional sign-off pending"
+      ]
+    },
+    "settings": {
+      "context_cushion": 1000,
+      "context_tokens": 16000,
+      "http_attempts": 3,
+      "http_timeout": 30,
+      "min_output_tokens": 256,
+      "min_score": 0.12,
+      "model": "",
+      "output_tokens": 1800,
+      "provider": "mock",
+      "publication_threshold": 85,
+      "revisions": 1,
+      "top_k": 3
+    },
+    "versions": {
+      "EXERCISE-PROTOCOL": "exercise-v4",
+      "WHO-CRISIS-2021": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11",
+      "WHO-PFA-2011": "2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11"
+    }
+  },
+  "summary": {
+    "issues": [
+      "incomplete_or_failed_chapter: C03",
+      "incomplete_or_failed_chapter: C04",
+      "incomplete_or_failed_chapter: C05",
+      "incomplete_or_failed_chapter: C06",
+      "incomplete_or_failed_chapter: C07",
+      "missing_required_source: CMRTC-CURRENT-APPROVED-POLICY",
+      "missing_required_source: IN-MHCA-2017-S23",
+      "score_below_threshold",
+      "unresolved_policy_question: CMR Technical Campus current approved policy and authorized institutional sign-off pending",
+      "unresolved_policy_question: Full primary legal text and current applicability require legal review"
+    ],
+    "operational_approval": false,
+    "review_bundle_publishable": false,
+    "score": 28.57,
+    "semantic_review": "pending",
+    "status": "partial_failure",
+    "threshold": 85
+  }
+}

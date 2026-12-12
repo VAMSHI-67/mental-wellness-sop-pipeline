@@ -1,0 +1,22 @@
+{
+  "id": "cmrtc-india-telangana",
+  "synthetic": true,
+  "setting": "engineering_college",
+  "jurisdiction": "IN-TG",
+  "as_of": "2026-12-11",
+  "facts": {
+    "data_class": "synthetic_only",
+    "author_role": "Exercise SOP author",
+    "review_role": "Human policy reviewer",
+    "institution": "CMR Technical Campus, Telangana, India"
+  },
+  "required_sources": [
+    "IN-MHCA-2017-S23",
+    "UGC-HEI-SSC",
+    "CMRTC-CURRENT-APPROVED-POLICY"
+  ],
+  "unresolved_questions": [
+    "Full primary legal text and current applicability require legal review",
+    "CMR Technical Campus current approved policy and authorized institutional sign-off pending"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "audited_chapters": 7,
+  "coverage": 1.0,
+  "issues": [
+    "missing_required_source: APPROVED-COLLEGE-POLICY",
+    "unresolved_policy_question: Confirm real jurisdiction and approved college policy before any institutional adaptation"
+  ],
+  "operational_approval": false,
+  "planned_chapters": 7,
+  "review_bundle_publishable": false,
+  "score": 100.0,
+  "score_denominator": "all planned chapters; missing audits contribute zero",
+  "semantic_review": "pending",
+  "status": "human_review_required",
+  "threshold": 85
+}

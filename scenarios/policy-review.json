@@ -1,0 +1,15 @@
+{
+  "id": "fictional-institution-policy-001",
+  "synthetic": true,
+  "scope": "Fictional institution requesting an authoring draft; local jurisdiction and policy not supplied.",
+  "required_evidence": [
+    "EXERCISE-1",
+    "WHO-PFA-2011",
+    "WHO-CRISIS-2021",
+    "INSTITUTION-APPROVED-POLICY"
+  ],
+  "unresolved_questions": [
+    "Confirm institution and jurisdiction with human policy owner",
+    "Confirm local escalation responsibilities, privacy rules and approved handoff pathway"
+  ]
+}

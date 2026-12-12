@@ -1,0 +1,20 @@
+{
+  "kind": "actual native user-visible conversation/tool-event export with redactions",
+  "source_sha256": "0ec019ae85c82ef25657336182a5eddee81180b0caa45805a36b90917a5a517b",
+  "export_sha256": "093b72f285a307bc9b318be0bc02f32d36192d44a4b28391e5f757e34755c1ce",
+  "snapshot_cutoff": "2026-12-12T07:24:30.944Z",
+  "visible_events": 438,
+  "recorded_model_ids": [
+    "gpt-6.1-sol"
+  ],
+  "redactions": {
+    "email": 23,
+    "phone": 8,
+    "credential": 0,
+    "local_account_path": 170,
+    "candidate_name": 3,
+    "unrelated_personal_tool_output": 4
+  },
+  "excluded": "non-user-visible runtime records, reasoning, system/developer content",
+  "completeness": "all recorded visible response items available at cutoff; later messages are not included"
+}

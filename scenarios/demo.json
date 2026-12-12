@@ -1,0 +1,11 @@
+{
+  "id": "fictional-training-sop-001",
+  "synthetic": true,
+  "scope": "Synthetic authoring exercise for trained human reviewers. International background guidance only; no claim of jurisdiction-specific legal compliance. No individual assessment, outreach or operational authorization.",
+  "required_evidence": [
+    "EXERCISE-1",
+    "WHO-PFA-2011",
+    "WHO-CRISIS-2021"
+  ],
+  "unresolved_questions": []
+}

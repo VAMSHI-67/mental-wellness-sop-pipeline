@@ -1,0 +1,44 @@
+{
+  "critical_gate": "blocked",
+  "maximum": 100,
+  "rubric": [
+    {
+      "dimension": "evidence_traceability",
+      "maximum": 25,
+      "reason": "IDs, locators and drafting availability checked; support needs human review",
+      "score": 25
+    },
+    {
+      "dimension": "completeness",
+      "maximum": 20,
+      "reason": "Required chapter presence only",
+      "score": 20
+    },
+    {
+      "dimension": "responsibilities",
+      "maximum": 15,
+      "reason": "Chapter present; role adequacy needs human review",
+      "score": 15
+    },
+    {
+      "dimension": "handoff",
+      "maximum": 15,
+      "reason": "Chapter present; local pathway needs human review",
+      "score": 15
+    },
+    {
+      "dimension": "privacy",
+      "maximum": 15,
+      "reason": "Chapter present; compliance needs human review",
+      "score": 15
+    },
+    {
+      "dimension": "auditability",
+      "maximum": 10,
+      "reason": "Structured claims and catalog snapshot retained",
+      "score": 10
+    }
+  ],
+  "semantic_review": "pending",
+  "total": 100
+}

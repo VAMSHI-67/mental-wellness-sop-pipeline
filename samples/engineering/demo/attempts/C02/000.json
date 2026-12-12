@@ -1,0 +1,50 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 7034
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C02",
+      "facts": {
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Separate verified source context from proposed exercise procedures and unresolved local authority.",
+      "steps": [
+        {
+          "action": "The source reviewer records the issuing body, date or undated status, version, jurisdiction, exact section and URL for each external claim. Fictional exercise procedures are labeled proposals, not authoritative legal or clinical evidence. Before local adoption, the authorized reviewer must verify applicable law and current college policy; missing or conflicting authority remains an open finding irrespective of the draft score.",
+          "content": "source verification",
+          "evidence": [
+            "C02-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C02-S1",
+          "owner": "Exercise coordinator",
+          "record": "source verification review record"
+        },
+        {
+          "action": "The policy reviewer maintains an adoption register covering the authorized response lead and backup, institution-approved emergency sequencing, professional referral pathway, consent and confidentiality exceptions, records access and retention, and follow-up responsibilities. Each entry needs an approved source and named approving role. The exercise may rehearse fictional roles, but no entry becomes approved through generation, a matching citation or a high audit score.",
+          "content": "local adoption prerequisites",
+          "evidence": [
+            "C02-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C02-S2",
+          "owner": "Exercise coordinator",
+          "record": "local adoption prerequisites review record"
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "933d96eeff5e5261b07e2eb657692026a7f12000c2eba4c9f46efc5e0ec186fd"
+}

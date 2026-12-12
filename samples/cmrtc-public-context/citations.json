@@ -1,0 +1,62 @@
+[
+  {
+    "chunk_id": "UGC-HEI-SSC",
+    "corpus": "public_health",
+    "issued": null,
+    "issuer": "University Grants Commission",
+    "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+    "semantic_support": "human_review_required",
+    "source_id": "UGC-HEI-SSC",
+    "step_id": "C01-S1",
+    "synthetic": false,
+    "text_match": true,
+    "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+    "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+    "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+  },
+  {
+    "chunk_id": "UGC-HEI-SSC",
+    "corpus": "public_health",
+    "issued": null,
+    "issuer": "University Grants Commission",
+    "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+    "semantic_support": "human_review_required",
+    "source_id": "UGC-HEI-SSC",
+    "step_id": "C01-S2",
+    "synthetic": false,
+    "text_match": true,
+    "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+    "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+    "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+  },
+  {
+    "chunk_id": "UGC-HEI-SSC",
+    "corpus": "public_health",
+    "issued": null,
+    "issuer": "University Grants Commission",
+    "locator": "PDF page 2, Guidelines 2(i) and 2(iii), Students Services Centre",
+    "semantic_support": "human_review_required",
+    "source_id": "UGC-HEI-SSC",
+    "step_id": "C02-S1",
+    "synthetic": false,
+    "text_match": true,
+    "title": "Guidelines for Promotion of Physical Fitness, Sports, Students Health, Welfare, Psychological and Emotional Well-Being at HEIs of India",
+    "url": "https://www.ugc.gov.in/pdfnews/7223595_Guidelines-for-Promotion-of-Physical-Fitness-Sports-Students-Health-Welfare-Psychological-and-Emotional-Well-Being-at-Higher-Educational-Institutions-of-India.pdf",
+    "version": "Official undated PDF; inspected 2026-12-11; current applicability needs human review"
+  },
+  {
+    "chunk_id": "WHO-CRISIS-2021-OVERVIEW",
+    "corpus": "public_health",
+    "issued": "2021-06-09",
+    "issuer": "World Health Organization",
+    "locator": "Overview, paragraph 1, sentence 2",
+    "semantic_support": "human_review_required",
+    "source_id": "WHO-CRISIS-2021",
+    "step_id": "C02-S2",
+    "synthetic": false,
+    "text_match": true,
+    "title": "Mental health crisis services: promoting person-centred and rights-based approaches — publication overview",
+    "url": "https://www.who.int/publications/i/item/9789240025721",
+    "version": "2021-06-09; ISBN 9789240025721; publication landing page checked 2026-12-11"
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "top_k": 3,
+  "min_score": 0.12,
+  "context_tokens": 16000,
+  "context_cushion": 1000,
+  "output_tokens": 1800,
+  "min_output_tokens": 256,
+  "revisions": 1,
+  "publication_threshold": 85,
+  "provider": "mock",
+  "model": ""
+}

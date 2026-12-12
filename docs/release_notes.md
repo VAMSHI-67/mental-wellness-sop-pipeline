@@ -1,0 +1,5 @@
+Synthetic Engineering College SOP authoring and review prototype. Deterministic offline mock, source-filtered retrieval, durable checkpoints, bounded repair and independent review gates. Includes actual privacy-redacted visible conversation exports; source snapshot cutoff and redactions are documented.
+
+India/Telangana and CMR Technical Campus are the user-confirmed target profile. Public UGC guidance is cataloged; complete primary legal-text/currentness verification and current college-policy approval remain pending. Historical college reporting is not represented as current approved policy. The real Anthropic authentication probe returned HTTP 401. Gemini 3.5 Flash-Lite has since completed all seven synthetic chapters and independent deterministic audits successfully (100/100, no mock fallback). Human semantic and college-policy approval remain pending. No operational approval, patient-facing advice, triage or outreach is provided.
+
+The demonstration is a captioned replay of actual recorded verification, not a live screen recording or candidate narration. AI-generated work and decisions are disclosed rather than attributed to the candidate.

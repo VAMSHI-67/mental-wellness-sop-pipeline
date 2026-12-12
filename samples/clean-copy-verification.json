@@ -1,0 +1,42 @@
+{
+  "python": "3.13.5",
+  "method": "new isolated copy, no installation, real subprocess commands",
+  "redactions": "temporary account path replaced where printed by CLI tests",
+  "results": [
+    {
+      "command": "python -m wellness_sop.cli --provider mock --out runs/demo",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "draft_ready_for_human_review: runs/demo/sop.md; structural score 100/100\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m unittest discover -s tests -v",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "human_review_required: <temporary-output>/sop.md; structural score 100/100\nFAILED: Output path exists; choose a new --out directory (no overwrite)\n",
+      "stderr": "test_http_permanent_not_retried (test_pipeline.AdapterTests.test_http_permanent_not_retried) ... ok\ntest_invalid_provider_envelope (test_pipeline.AdapterTests.test_invalid_provider_envelope) ... ok\ntest_request_contract_simulated (test_pipeline.AdapterTests.test_request_contract_simulated) ... ok\ntest_timeout_is_bounded_and_actionable (test_pipeline.AdapterTests.test_timeout_is_bounded_and_actionable) ... ok\ntest_transient_http_recovers (test_pipeline.AdapterTests.test_transient_http_recovers) ... ok\ntest_citation_not_available_to_drafting_rejected (test_pipeline.PipelineTests.test_citation_not_available_to_drafting_rejected) ... ok\ntest_end_to_end_repeatable_without_network (test_pipeline.PipelineTests.test_end_to_end_repeatable_without_network) ... ok\ntest_high_score_missing_evidence_is_blocked (test_pipeline.PipelineTests.test_high_score_missing_evidence_is_blocked) ... ok\ntest_malformed_and_citation_failures (test_pipeline.PipelineTests.test_malformed_and_citation_failures) ... ok\ntest_no_overwrite_and_exit_codes (test_pipeline.PipelineTests.test_no_overwrite_and_exit_codes) ... ok\ntest_non_synthetic_rejected (test_pipeline.PipelineTests.test_non_synthetic_rejected) ... ok\ntest_structurally_successful_fixture (test_pipeline.PipelineTests.test_structurally_successful_fixture) ... ok\ntest_trace_sample_claim_to_exact_local_section (test_pipeline.PipelineTests.test_trace_sample_claim_to_exact_local_section) ... ok\ntest_audit_detects_artifact_tampering (test_review.ReviewTests.test_audit_detects_artifact_tampering) ... ok\ntest_background_evidence_is_actually_cited (test_review.ReviewTests.test_background_evidence_is_actually_cited) ... ok\ntest_bounded_revisions_record_reasons_and_can_recover (test_review.ReviewTests.test_bounded_revisions_record_reasons_and_can_recover) ... ok\ntest_malformed_envelope_type_is_actionable (test_review.ReviewTests.test_malformed_envelope_type_is_actionable) ... ok\ntest_plausible_claim_with_valid_id_is_flagged (test_review.ReviewTests.test_plausible_claim_with_valid_id_is_flagged) ... ok\ntest_revision_limit_and_nonrepairable_policy_gap (test_review.ReviewTests.test_revision_limit_and_nonrepairable_policy_gap) ... ok\n\n----------------------------------------------------------------------\nRan 19 tests in 0.175s\n\nOK\n"
+    },
+    {
+      "command": "python -m wellness_sop.cli --scenario scenarios/policy-review.json --out runs/policy-review",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout": "human_review_required: runs/policy-review/sop.md; structural score 100/100\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.cli --scenario scenarios/missing-evidence.json --out runs/missing-evidence",
+      "expected_exit": 2,
+      "actual_exit": 2,
+      "stdout": "human_review_required: runs/missing-evidence/sop.md; structural score 100/100\n",
+      "stderr": ""
+    },
+    {
+      "command": "python -m wellness_sop.audit runs/demo --claim claim-6",
+      "expected_exit": 0,
+      "actual_exit": 0,
+      "stdout": "CONSISTENT: draft_ready_for_human_review; operational approval: false\nclaim-6: The WHO psychological first aid guide frames support around respect for dignity, culture and individual abilities.\nEvidence: WHO-PFA-2011 / Overview, paragraph 1, sentence 3\nSource: Psychological first aid: Guide for field workers \u2014 publication overview | WHO; War Trauma Foundation; World Vision International | 2011-10-02; ISBN 9789241548205; publication landing page checked 2026-12-11\nURL/path: https://www.who.int/publications/i/item/9789241548205\nSemantic support and local applicability: human review required\n",
+      "stderr": ""
+    }
+  ]
+}

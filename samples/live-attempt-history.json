@@ -1,0 +1,69 @@
+[
+  {
+    "run": "gemini-live-verified-01",
+    "requested_model": "gemini-2.5-flash-lite",
+    "engine_version": "2.2.0",
+    "status": "partial_failure",
+    "score": 0.0,
+    "chapter_errors": {
+      "C01": "Gemini HTTP 404; check key/model/free-tier quota; no fallback",
+      "C02": "dependency_unavailable",
+      "C03": "dependency_unavailable",
+      "C04": "dependency_unavailable",
+      "C05": "dependency_unavailable",
+      "C06": "dependency_unavailable",
+      "C07": "dependency_unavailable"
+    },
+    "audit_issues": [
+      "incomplete_or_failed_chapter: C01",
+      "incomplete_or_failed_chapter: C02",
+      "incomplete_or_failed_chapter: C03",
+      "incomplete_or_failed_chapter: C04",
+      "incomplete_or_failed_chapter: C05",
+      "incomplete_or_failed_chapter: C06",
+      "incomplete_or_failed_chapter: C07",
+      "missing_required_source: EXERCISE-PROTOCOL",
+      "score_below_threshold"
+    ],
+    "mock_fallback": false
+  },
+  {
+    "run": "gemini-live-verified-02",
+    "requested_model": "gemini-3.5-flash-lite",
+    "engine_version": "2.2.0",
+    "status": "human_review_required",
+    "score": 87.86,
+    "chapter_errors": {},
+    "audit_issues": [
+      "C02: citation_support_not_established: C02-EX-1",
+      "C02: unsupported_action: C02-S1",
+      "C02: unsupported_action: C02-S2",
+      "C03: citation_support_not_established: C03-EX-1",
+      "C03: citation_support_not_established: C03-EX-2",
+      "C03: unsupported_action: C03-S1",
+      "C03: unsupported_action: C03-S2",
+      "C04: citation_support_not_established: C04-EX-1",
+      "C04: citation_support_not_established: C04-EX-2",
+      "C04: unsupported_action: C04-1",
+      "C04: unsupported_action: C04-2",
+      "C06: citation_support_not_established: C06-EX-1",
+      "C06: citation_support_not_established: C06-EX-2",
+      "C06: incomplete_chapter",
+      "C06: unsupported_action: C06-S1",
+      "C06: unsupported_action: C06-S2",
+      "C07: citation_support_not_established: C07-EX-1",
+      "C07: unsupported_action: C07-1"
+    ],
+    "mock_fallback": false
+  },
+  {
+    "run": "gemini-live-verified-03",
+    "requested_model": "gemini-3.5-flash-lite",
+    "engine_version": "2.3.0",
+    "status": "ready_for_human_review",
+    "score": 100.0,
+    "chapter_errors": {},
+    "audit_issues": [],
+    "mock_fallback": false
+  }
+]

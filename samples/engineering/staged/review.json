@@ -1,0 +1,13 @@
+{
+  "audited_chapters": 7,
+  "coverage": 1.0,
+  "issues": [],
+  "operational_approval": false,
+  "planned_chapters": 7,
+  "review_bundle_publishable": true,
+  "score": 100.0,
+  "score_denominator": "all planned chapters; missing audits contribute zero",
+  "semantic_review": "pending",
+  "status": "ready_for_human_review",
+  "threshold": 85
+}

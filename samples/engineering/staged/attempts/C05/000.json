@@ -1,0 +1,50 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 6081
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C05",
+      "facts": {
+        "data_class": "synthetic_only",
+        "emergency_sequence": "Human response lead follows approved institutional procedure; software makes no urgency or dispatch decision.",
+        "review_role": "Human response lead and policy reviewer"
+      },
+      "objective": "Define controlled staff communication and accountable follow-up within the tabletop exercise.",
+      "steps": [
+        {
+          "action": "The response lead owns decisions about who may receive information under approved policy. The coordinator records the intended recipient role, purpose, minimum information, authorized channel and authorizing role in the exercise log. Notifications to family, college leadership or outside services require the responsible human to verify consent, confidentiality rules and any applicable exception; this draft establishes no exception and the software performs no outreach or patient communication.",
+          "content": "authorized communication record",
+          "evidence": [
+            "C05-EX-1"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C05-S1",
+          "owner": "Exercise coordinator",
+          "record": "authorized communication record review record"
+        },
+        {
+          "action": "After a rehearsed handoff, the response lead assigns a follow-up owner and a facilitator-approved review point. The coordinator records acceptance of the next action, unresolved questions and the evidence needed to close each question. Closure requires the human lead to confirm the handoff outcome and ownership of remaining work; it does not mean a person is safe, recovered or clinically cleared. A missed review point or unresolved owner remains open for facilitator review.",
+          "content": "follow-up and closure",
+          "evidence": [
+            "C05-EX-2"
+          ],
+          "handoff": "Human response lead and policy reviewer",
+          "id": "C05-S2",
+          "owner": "Exercise coordinator",
+          "record": "follow-up and closure review record"
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "423aa2e3c0d3a570514513f3d96e822b5595871e1f1ec888f5d2d7f01e52e578"
+}

@@ -1,0 +1,49 @@
+{
+  "data": {
+    "budget": {
+      "context_limit": 16000,
+      "cushion": 1000,
+      "estimator": "utf8_bytes_plus_2048_protocol_reserve",
+      "max_completion_tokens": 1800,
+      "minimum_output_tokens": 256,
+      "prompt_estimate": 5685
+    },
+    "correction": 0,
+    "draft": {
+      "chapter_id": "C02",
+      "facts": {
+        "data_class": "synthetic_only",
+        "review_role": "Human policy reviewer"
+      },
+      "objective": "Assemble reviewable evidence without inventing applicable law.",
+      "steps": [
+        {
+          "action": "UGC guidance describes a Students Services Centre and assigns its management to an appropriate Director or Dean-level position; the institution decides the assignment modality.",
+          "content": "source verification",
+          "evidence": [
+            "UGC-HEI-SSC"
+          ],
+          "handoff": "Human policy reviewer",
+          "id": "C02-S1",
+          "owner": "Exercise SOP author",
+          "record": "source verification review record"
+        },
+        {
+          "action": "The WHO crisis-services overview describes examples that respect legal capacity and human rights while avoiding force and coercion.",
+          "content": "scope review",
+          "evidence": [
+            "WHO-CRISIS-2021-OVERVIEW"
+          ],
+          "handoff": "Human policy reviewer",
+          "id": "C02-S2",
+          "owner": "Exercise SOP author",
+          "record": "scope review review record"
+        }
+      ]
+    },
+    "index": 0,
+    "revision_reasons": [],
+    "state": "generated"
+  },
+  "sha256": "119b3aea9597394374cac22494d40fc15122f851bf63338d12d225a016fbdc32"
+}

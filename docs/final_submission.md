@@ -1,5 +1,9 @@
 # Final submission review packet
 
+## Disclosure refresh — 13 December 2026
+
+Candidate-confirmed availability: **Immediate joining**. The actual redacted native transcript has been refreshed to 538 visible events through 2026-12-13T13:21:14.898Z, including prior implementation/publication and form preparation. See ai_interaction_log/index.md and its actual export metadata. Later maintenance events are outside this declared snapshot. The submission form remains unsubmitted with personal confirmation unchecked.
+
 All five assessment pages have been read. Pages 4–5 add failure-analysis answers and a personal declaration, not a new UI or agent framework. See [verified final-page requirements](assessment_pages_4_5.md) and [proposed answers](failure_analysis.md). Nothing has been submitted.
 
 ## Short reviewer path
